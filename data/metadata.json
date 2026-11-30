@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-11-30T09:58:06.940969Z",
+  "generated_at": "2026-11-30T23:22:48.350175Z",
   "source": "SEC EDGAR Form 4 + Finansinspektionen + congressional disclosure mirrors + Federal Register + Stooq/Yahoo EOD",
   "is_demo": false,
-  "record_count": 1066,
+  "record_count": 1070,
   "people_count": 209,
   "political_trade_count": 411,
   "policy_event_count": 119,
@@ -12,7 +12,7 @@
   "top_per_market_category": 100,
   "group_counts": {
     "Sverige|Övrigt|business_leader": 100,
-    "Sverige|Hälsa|corporate_insider": 89,
+    "Sverige|Hälsa|corporate_insider": 93,
     "Sverige|Finans|corporate_insider": 100,
     "Sverige|Övrigt|corporate_insider": 100,
     "Sverige|Industri|corporate_insider": 39,
@@ -37,7 +37,7 @@
   },
   "person_type_counts": {
     "business_leader": 243,
-    "corporate_insider": 412,
+    "corporate_insider": 416,
     "political": 411
   },
   "source_status": {
@@ -47,7 +47,7 @@
     },
     "Sverige": {
       "ok": true,
-      "new_records": 46
+      "new_records": 36
     },
     "US politicians": {
       "ok": true,
