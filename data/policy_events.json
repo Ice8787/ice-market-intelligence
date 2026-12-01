@@ -1,5 +1,83 @@
 [
   {
+    "id": "2026-24362",
+    "title": "Combined Notice of Filings #1",
+    "publication_date": "2026-12-01",
+    "document_type": "Notice",
+    "abstract": "",
+    "category": "Övrigt",
+    "subcategory": "Ej klassificerad",
+    "search_term": "tariff",
+    "agencies": [
+      "Energy Department",
+      "Federal Energy Regulatory Commission"
+    ],
+    "source_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24362/combined-notice-of-filings-1",
+    "is_official": true
+  },
+  {
+    "id": "2026-24371",
+    "title": "Self-Regulatory Organizations; Cboe Futures Exchange, LLC; Notice of a Filing of a Proposed Rule Change Regarding Application of CFE Rules To Reference Interests",
+    "publication_date": "2026-12-01",
+    "document_type": "Notice",
+    "abstract": "",
+    "category": "Övrigt",
+    "subcategory": "Ej klassificerad",
+    "search_term": "trade",
+    "agencies": [
+      "Securities and Exchange Commission"
+    ],
+    "source_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24371/self-regulatory-organizations-cboe-futures-exchange-llc-notice-of-a-filing-of-a-proposed-rule-change",
+    "is_official": true
+  },
+  {
+    "id": "2026-24356",
+    "title": "Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.11 Limit Up-Limit Down and Trading Pauses in Individual Securities Due to Extraordinary Market Volatility",
+    "publication_date": "2026-12-01",
+    "document_type": "Notice",
+    "abstract": "",
+    "category": "Övrigt",
+    "subcategory": "Ej klassificerad",
+    "search_term": "trade",
+    "agencies": [
+      "Securities and Exchange Commission"
+    ],
+    "source_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24356/self-regulatory-organizations-nyse-texas-inc-notice-of-filing-and-immediate-effectiveness-of",
+    "is_official": true
+  },
+  {
+    "id": "2026-24333",
+    "title": "Notice of Inventory Completion: Beloit College, Logan Museum of Anthropology, Beloit, WI",
+    "publication_date": "2026-12-01",
+    "document_type": "Notice",
+    "abstract": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Beloit College, Logan Museum of Anthropology (LMA) has completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and Indian Tribes or Native Hawaiian organizations in this notice.",
+    "category": "Övrigt",
+    "subcategory": "Ej klassificerad",
+    "search_term": "trade",
+    "agencies": [
+      "Interior Department",
+      "National Park Service"
+    ],
+    "source_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24333/notice-of-inventory-completion-beloit-college-logan-museum-of-anthropology-beloit-wi",
+    "is_official": true
+  },
+  {
+    "id": "2026-24349",
+    "title": "Firearms License Processes When Changing Control",
+    "publication_date": "2026-12-01",
+    "document_type": "Proposed Rule",
+    "abstract": "The Bureau of Alcohol, Tobacco, Firearms, and Explosives (\"ATF\") is proposing to amend Department of Justice (\"Department\") regulations to clarify the circumstances in which changing control of a licensed business entity affects its license status and whether it may renew its license.",
+    "category": "Övrigt",
+    "subcategory": "Ej klassificerad",
+    "search_term": "export controls",
+    "agencies": [
+      "Justice Department",
+      "Alcohol, Tobacco, Firearms, and Explosives Bureau"
+    ],
+    "source_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24349/firearms-license-processes-when-changing-control",
+    "is_official": true
+  },
+  {
     "id": "2026-24278",
     "title": "Shopping Carts and Parts Thereof From China; Revised Schedule for the Subject Investigations",
     "publication_date": "2026-11-30",
@@ -115,7 +193,7 @@
     "abstract": "The U.S. Department of Commerce (Commerce) determines that imports of disposable aluminum containers, pans, trays, and lids (aluminum containers) completed in the Socialist Republic of Vietnam (Vietnam) using aluminum foil produced in the People's Republic of China (China) are circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on aluminum containers from China.",
     "category": "Energi",
     "subcategory": "Automatisk namnklassning – verifiera",
-    "search_term": "trade",
+    "search_term": "tariff",
     "agencies": [
       "Commerce Department",
       "International Trade Administration"
@@ -644,36 +722,6 @@
       "Export-Import Bank"
     ],
     "source_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24204/application-for-final-commitment-for-a-long-term-loan-or-financial-guarantee-in-excess-of-100",
-    "is_official": true
-  },
-  {
-    "id": "2026-24194",
-    "title": "Self-Regulatory Organizations; Fixed Income Clearing Corporation; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change to Further Facilitate Access to Clearance and Settlement Services at the Government Securities Division",
-    "publication_date": "2026-11-30",
-    "document_type": "Notice",
-    "abstract": "",
-    "category": "Övrigt",
-    "subcategory": "Ej klassificerad",
-    "search_term": "trade",
-    "agencies": [
-      "Securities and Exchange Commission"
-    ],
-    "source_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24194/self-regulatory-organizations-fixed-income-clearing-corporation-notice-of-filing-and-immediate",
-    "is_official": true
-  },
-  {
-    "id": "2026-24193",
-    "title": "Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Adopt Rules To Permit the Listing of Binary Equity Options",
-    "publication_date": "2026-11-30",
-    "document_type": "Notice",
-    "abstract": "",
-    "category": "Övrigt",
-    "subcategory": "Ej klassificerad",
-    "search_term": "trade",
-    "agencies": [
-      "Securities and Exchange Commission"
-    ],
-    "source_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24193/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
     "is_official": true
   },
   {
@@ -1213,22 +1261,6 @@
     "is_official": true
   },
   {
-    "id": "2026-23890",
-    "title": "Bonneville Power Administration; Notice of Filing",
-    "publication_date": "2026-11-24",
-    "document_type": "Notice",
-    "abstract": "",
-    "category": "Energi",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "search_term": "tariff",
-    "agencies": [
-      "Energy Department",
-      "Federal Energy Regulatory Commission"
-    ],
-    "source_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23890/bonneville-power-administration-notice-of-filing",
-    "is_official": true
-  },
-  {
     "id": "2026-23859",
     "title": "Oil and Gas and Sulfur Operations in the Outer Continental Shelf-Documents Incorporated by Reference",
     "publication_date": "2026-11-24",
@@ -1401,22 +1433,6 @@
       ""
     ],
     "source_url": "https://www.federalregister.gov/documents/2026/11/20/2026-23643/arms-sales-notification",
-    "is_official": true
-  },
-  {
-    "id": "2026-23642",
-    "title": "Arms Sales Notification",
-    "publication_date": "2026-11-20",
-    "document_type": "Notice",
-    "abstract": "The DoD (referred to herein as \"the Department,\" \"Department of War\" or \"DoW\") is publishing the unclassified text of an arms sales notification.",
-    "category": "Övrigt",
-    "subcategory": "Ej klassificerad",
-    "search_term": "export controls",
-    "agencies": [
-      "Defense Department",
-      ""
-    ],
-    "source_url": "https://www.federalregister.gov/documents/2026/11/20/2026-23642/arms-sales-notification",
     "is_official": true
   },
   {
