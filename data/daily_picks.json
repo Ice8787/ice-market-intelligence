@@ -1,15 +1,50 @@
 [
   {
     "rank": 1,
+    "ticker": "SI",
+    "as_of": "2026-12-02",
+    "watch_score": 76,
+    "label": "Stark bevakningssignal",
+    "current_price": 23.829999923706055,
+    "momentum20": 20.23,
+    "momentum60": 19.21,
+    "volume_ratio": 3.97,
+    "rsi14": 62.4,
+    "trend_score": 95,
+    "reasons": [
+      "Kurs över 20-dagars medelvärde",
+      "20-dagars trend över 50-dagars trend",
+      "Positivt 20-dagars momentum",
+      "Ovanligt hög dagsvolym",
+      "RSI visar styrka utan extrem överköpt nivå"
+    ],
+    "risk_flags": [],
+    "supporting_buys": [
+      {
+        "person_name": "Thomas R Carper",
+        "person_type": "political",
+        "date": "2020-11-20",
+        "value": 8000.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/35aec3a8-60a7-4f06-bae3-3b202949e5e5/"
+      }
+    ],
+    "supporting_buy_count": 1,
+    "historical_median_30d": null,
+    "historical_median_90d": null,
+    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
+  },
+  {
+    "rank": 2,
     "ticker": "SBIO",
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "watch_score": 61,
     "label": "Måttlig bevakningssignal",
-    "current_price": 59.165000915527344,
-    "momentum20": 10.69,
-    "momentum60": -12.56,
-    "volume_ratio": 0.79,
-    "rsi14": 54.9,
+    "current_price": 60.50699996948242,
+    "momentum20": 11.29,
+    "momentum60": -9.45,
+    "volume_ratio": 0.6,
+    "rsi14": 56.8,
     "trend_score": 75,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
@@ -36,80 +71,25 @@
     "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
   },
   {
-    "rank": 2,
-    "ticker": "F",
-    "as_of": "2026-12-01",
-    "watch_score": 54,
-    "label": "Måttlig bevakningssignal",
-    "current_price": 12.319999694824219,
-    "momentum20": -2.22,
-    "momentum60": -15.73,
-    "volume_ratio": 1.53,
-    "rsi14": 50.9,
-    "trend_score": 55,
-    "reasons": [
-      "Kurs över 20-dagars medelvärde",
-      "Ovanligt hög dagsvolym",
-      "RSI visar styrka utan extrem överköpt nivå"
-    ],
-    "risk_flags": [],
-    "supporting_buys": [
-      {
-        "person_name": "Ron L Wyden",
-        "person_type": "political",
-        "date": "2020-08-11",
-        "value": 32500.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/33782dc2-cf18-4f2f-82c3-64d6e9572596/"
-      },
-      {
-        "person_name": "Ron L Wyden",
-        "person_type": "political",
-        "date": "2020-07-13",
-        "value": 8000.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/e29a0a93-7153-42f3-97c5-e9f68fe47820/"
-      },
-      {
-        "person_name": "Ron L Wyden",
-        "person_type": "political",
-        "date": "2020-04-17",
-        "value": 32500.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/d411d8c3-b780-4e4e-8490-aa790811fa5f/"
-      },
-      {
-        "person_name": "John Hoeven",
-        "person_type": "political",
-        "date": "2014-04-28",
-        "value": 75000.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/da7d4e7e-8858-4dc1-ba7e-800c7ce82e7f/"
-      }
-    ],
-    "supporting_buy_count": 4,
-    "historical_median_30d": null,
-    "historical_median_90d": null,
-    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
-  },
-  {
     "rank": 3,
     "ticker": "ICE",
-    "as_of": "2026-12-01",
-    "watch_score": 51,
+    "as_of": "2026-12-02",
+    "watch_score": 54,
     "label": "Måttlig bevakningssignal",
-    "current_price": 178.75999450683594,
-    "momentum20": 3.76,
-    "momentum60": 10.85,
-    "volume_ratio": 0.84,
-    "rsi14": 54.7,
-    "trend_score": 55,
+    "current_price": 179.86000061035156,
+    "momentum20": 5.22,
+    "momentum60": 14.01,
+    "volume_ratio": 0.75,
+    "rsi14": 48.4,
+    "trend_score": 60,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
       "20-dagars trend över 50-dagars trend",
-      "RSI visar styrka utan extrem överköpt nivå"
+      "Positivt 20-dagars momentum"
     ],
-    "risk_flags": [],
+    "risk_flags": [
+      "Volymen bekräftar inte rörelsen"
+    ],
     "supporting_buys": [
       {
         "person_name": "Kelly Loeffler",
@@ -127,48 +107,15 @@
   },
   {
     "rank": 4,
-    "ticker": "SI",
-    "as_of": "2026-12-01",
-    "watch_score": 50,
-    "label": "Måttlig bevakningssignal",
-    "current_price": 20.93000030517578,
-    "momentum20": 8.33,
-    "momentum60": 3.0,
-    "volume_ratio": 0.94,
-    "rsi14": 39.6,
-    "trend_score": 60,
-    "reasons": [
-      "Kurs över 20-dagars medelvärde",
-      "20-dagars trend över 50-dagars trend",
-      "Positivt 20-dagars momentum"
-    ],
-    "risk_flags": [],
-    "supporting_buys": [
-      {
-        "person_name": "Thomas R Carper",
-        "person_type": "political",
-        "date": "2020-11-20",
-        "value": 8000.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/35aec3a8-60a7-4f06-bae3-3b202949e5e5/"
-      }
-    ],
-    "supporting_buy_count": 1,
-    "historical_median_30d": null,
-    "historical_median_90d": null,
-    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
-  },
-  {
-    "rank": 5,
     "ticker": "PAGS",
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "watch_score": 47,
     "label": "Svag bevakningssignal",
-    "current_price": 8.640000343322754,
-    "momentum20": 9.51,
-    "momentum60": -11.2,
-    "volume_ratio": 0.64,
-    "rsi14": 65.7,
+    "current_price": 8.3100004196167,
+    "momentum20": 8.63,
+    "momentum60": -14.77,
+    "volume_ratio": 0.57,
+    "rsi14": 55.9,
     "trend_score": 55,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
@@ -191,6 +138,72 @@
     "supporting_buy_count": 1,
     "historical_median_30d": null,
     "historical_median_90d": null,
+    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
+  },
+  {
+    "rank": 5,
+    "ticker": "CSCO",
+    "as_of": "2026-12-02",
+    "watch_score": 43,
+    "label": "Svag bevakningssignal",
+    "current_price": 101.44000244140625,
+    "momentum20": -1.49,
+    "momentum60": -7.08,
+    "volume_ratio": 0.74,
+    "rsi14": 51.0,
+    "trend_score": 35,
+    "reasons": [
+      "Kurs över 20-dagars medelvärde",
+      "RSI visar styrka utan extrem överköpt nivå"
+    ],
+    "risk_flags": [
+      "Volymen bekräftar inte rörelsen"
+    ],
+    "supporting_buys": [
+      {
+        "person_name": "Kelly Loeffler",
+        "person_type": "political",
+        "date": "2020-04-07",
+        "value": 32500.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/2b47d301-0318-4604-bd14-a0b9c1b8437f/"
+      },
+      {
+        "person_name": "Ron L Wyden",
+        "person_type": "political",
+        "date": "2020-04-06",
+        "value": 32500.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/d411d8c3-b780-4e4e-8490-aa790811fa5f/"
+      },
+      {
+        "person_name": "Thomas R Carper",
+        "person_type": "political",
+        "date": "2020-03-24",
+        "value": 8000.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/6beec58d-0b48-4346-9d9e-2f4cb6e88264/"
+      },
+      {
+        "person_name": "Kelly Loeffler",
+        "person_type": "political",
+        "date": "2020-03-20",
+        "value": 75000.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/2b47d301-0318-4604-bd14-a0b9c1b8437f/"
+      },
+      {
+        "person_name": "Kelly Loeffler",
+        "person_type": "political",
+        "date": "2020-03-13",
+        "value": 175000.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/2b47d301-0318-4604-bd14-a0b9c1b8437f/"
+      }
+    ],
+    "supporting_buy_count": 6,
+    "historical_median_30d": 0.65,
+    "historical_median_90d": 6.77,
     "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
   }
 ]
