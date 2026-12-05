@@ -1,12 +1,12 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-05T06:01:09.977337Z",
+  "generated_at": "2026-12-05T13:50:22.866637Z",
   "source": "SEC EDGAR Form 4 + Finansinspektionen + congressional disclosure mirrors + Federal Register + Stooq/Yahoo EOD",
   "is_demo": false,
   "record_count": 1092,
   "people_count": 213,
   "political_trade_count": 411,
-  "policy_event_count": 118,
+  "policy_event_count": 123,
   "trend_count": 22,
   "daily_pick_count": 5,
   "top_per_market_category": 100,
@@ -47,7 +47,7 @@
     },
     "Sverige": {
       "ok": true,
-      "new_records": 42
+      "new_records": 40
     },
     "US politicians": {
       "ok": true,
