@@ -8,7 +8,7 @@
       "Hälsa"
     ],
     "history": {
-      "tracked_buys": 40,
+      "tracked_buys": 42,
       "positive_90d_rate": 0,
       "median_return_90d": null,
       "median_excess_90d": null
@@ -218,15 +218,15 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "962187cd035f75",
-    "name": "Thomas Reynaud",
-    "person_type": "corporate_insider",
-    "primary_role": "Styrelseordförande",
+    "id": "4f5c12e035f4fc",
+    "name": "Vibeke Gyllenram",
+    "person_type": "business_leader",
+    "primary_role": "Verkställande direktör (VD)",
     "categories": [
-      "Övrigt"
+      "Industri"
     ],
     "history": {
-      "tracked_buys": 9,
+      "tracked_buys": 10,
       "positive_90d_rate": 0,
       "median_return_90d": null,
       "median_excess_90d": null
@@ -234,12 +234,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "4f5c12e035f4fc",
-    "name": "Vibeke Gyllenram",
-    "person_type": "business_leader",
-    "primary_role": "Verkställande direktör (VD)",
+    "id": "962187cd035f75",
+    "name": "Thomas Reynaud",
+    "person_type": "corporate_insider",
+    "primary_role": "Styrelseordförande",
     "categories": [
-      "Industri"
+      "Övrigt"
     ],
     "history": {
       "tracked_buys": 9,
