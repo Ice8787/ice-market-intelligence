@@ -1,20 +1,55 @@
 [
   {
     "rank": 1,
-    "ticker": "SBIO",
-    "as_of": "2026-12-07",
+    "ticker": "SI",
+    "as_of": "2026-12-08",
     "watch_score": 61,
     "label": "Måttlig bevakningssignal",
-    "current_price": 58.5099983215332,
-    "momentum20": 4.89,
-    "momentum60": -7.55,
-    "volume_ratio": 1.72,
-    "rsi14": 66.0,
+    "current_price": 23.614999771118164,
+    "momentum20": 10.04,
+    "momentum60": 28.69,
+    "volume_ratio": 0.45,
+    "rsi14": 63.0,
     "trend_score": 75,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
       "20-dagars trend över 50-dagars trend",
-      "Ovanligt hög dagsvolym",
+      "Positivt 20-dagars momentum",
+      "RSI visar styrka utan extrem överköpt nivå"
+    ],
+    "risk_flags": [
+      "Volymen bekräftar inte rörelsen"
+    ],
+    "supporting_buys": [
+      {
+        "person_name": "Thomas R Carper",
+        "person_type": "political",
+        "date": "2020-11-20",
+        "value": 8000.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/35aec3a8-60a7-4f06-bae3-3b202949e5e5/"
+      }
+    ],
+    "supporting_buy_count": 1,
+    "historical_median_30d": null,
+    "historical_median_90d": null,
+    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
+  },
+  {
+    "rank": 2,
+    "ticker": "DDOG",
+    "as_of": "2026-12-08",
+    "watch_score": 47,
+    "label": "Svag bevakningssignal",
+    "current_price": 189.13999938964844,
+    "momentum20": 5.3,
+    "momentum60": -17.78,
+    "volume_ratio": 1.21,
+    "rsi14": 62.4,
+    "trend_score": 55,
+    "reasons": [
+      "Kurs över 20-dagars medelvärde",
+      "Positivt 20-dagars momentum",
       "RSI visar styrka utan extrem överköpt nivå"
     ],
     "risk_flags": [],
@@ -34,78 +69,21 @@
     "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
   },
   {
-    "rank": 2,
-    "ticker": "F",
-    "as_of": "2026-12-07",
-    "watch_score": 54,
-    "label": "Måttlig bevakningssignal",
-    "current_price": 12.109999656677246,
-    "momentum20": -2.65,
-    "momentum60": -13.31,
-    "volume_ratio": 1.59,
-    "rsi14": 58.0,
+    "rank": 3,
+    "ticker": "SBIO",
+    "as_of": "2026-12-08",
+    "watch_score": 47,
+    "label": "Svag bevakningssignal",
+    "current_price": 56.630001068115234,
+    "momentum20": -1.68,
+    "momentum60": -11.11,
+    "volume_ratio": 1.21,
+    "rsi14": 59.7,
     "trend_score": 55,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
-      "Ovanligt hög dagsvolym",
-      "RSI visar styrka utan extrem överköpt nivå"
-    ],
-    "risk_flags": [],
-    "supporting_buys": [
-      {
-        "person_name": "Ron L Wyden",
-        "person_type": "political",
-        "date": "2020-08-11",
-        "value": 32500.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/33782dc2-cf18-4f2f-82c3-64d6e9572596/"
-      },
-      {
-        "person_name": "Ron L Wyden",
-        "person_type": "political",
-        "date": "2020-07-13",
-        "value": 8000.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/e29a0a93-7153-42f3-97c5-e9f68fe47820/"
-      },
-      {
-        "person_name": "Ron L Wyden",
-        "person_type": "political",
-        "date": "2020-04-17",
-        "value": 32500.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/d411d8c3-b780-4e4e-8490-aa790811fa5f/"
-      },
-      {
-        "person_name": "John Hoeven",
-        "person_type": "political",
-        "date": "2014-04-28",
-        "value": 75000.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/da7d4e7e-8858-4dc1-ba7e-800c7ce82e7f/"
-      }
-    ],
-    "supporting_buy_count": 4,
-    "historical_median_30d": null,
-    "historical_median_90d": null,
-    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
-  },
-  {
-    "rank": 3,
-    "ticker": "SI",
-    "as_of": "2026-12-07",
-    "watch_score": 50,
-    "label": "Måttlig bevakningssignal",
-    "current_price": 24.860000610351562,
-    "momentum20": 21.03,
-    "momentum60": 34.16,
-    "volume_ratio": 1.03,
-    "rsi14": 70.7,
-    "trend_score": 60,
-    "reasons": [
-      "Kurs över 20-dagars medelvärde",
       "20-dagars trend över 50-dagars trend",
-      "Positivt 20-dagars momentum"
+      "RSI visar styrka utan extrem överköpt nivå"
     ],
     "risk_flags": [],
     "supporting_buys": [
@@ -126,14 +104,14 @@
   {
     "rank": 4,
     "ticker": "CSCO",
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "watch_score": 47,
     "label": "Svag bevakningssignal",
-    "current_price": 110.63999938964844,
-    "momentum20": 17.89,
-    "momentum60": -1.33,
-    "volume_ratio": 1.06,
-    "rsi14": 72.8,
+    "current_price": 117.1500015258789,
+    "momentum20": 18.75,
+    "momentum60": 6.44,
+    "volume_ratio": 1.14,
+    "rsi14": 76.7,
     "trend_score": 40,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
@@ -192,19 +170,19 @@
   {
     "rank": 5,
     "ticker": "BYND",
-    "as_of": "2026-12-07",
-    "watch_score": 43,
+    "as_of": "2026-12-08",
+    "watch_score": 40,
     "label": "Svag bevakningssignal",
-    "current_price": 7.420000076293945,
-    "momentum20": 23.05,
-    "momentum60": -27.33,
-    "volume_ratio": 2.23,
-    "rsi14": 70.4,
-    "trend_score": 60,
+    "current_price": 7.039999961853027,
+    "momentum20": 15.41,
+    "momentum60": -31.72,
+    "volume_ratio": 0.84,
+    "rsi14": 68.9,
+    "trend_score": 55,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
       "Positivt 20-dagars momentum",
-      "Ovanligt hög dagsvolym"
+      "RSI visar styrka utan extrem överköpt nivå"
     ],
     "risk_flags": [
       "Ingen matchande offentlig köpsignal i datasetet"

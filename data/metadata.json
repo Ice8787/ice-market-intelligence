@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-08T09:54:57.231892Z",
+  "generated_at": "2026-12-08T20:57:36.569448Z",
   "source": "SEC EDGAR Form 4 + Finansinspektionen + congressional disclosure mirrors + Federal Register + Stooq/Yahoo EOD",
   "is_demo": false,
   "record_count": 1102,
-  "people_count": 214,
+  "people_count": 213,
   "political_trade_count": 411,
   "policy_event_count": 125,
   "trend_count": 22,
@@ -46,8 +46,8 @@
       "error": "HTTP Error 403: Forbidden"
     },
     "Sverige": {
-      "ok": false,
-      "error": "The read operation timed out"
+      "ok": true,
+      "new_records": 42
     },
     "US politicians": {
       "ok": true,
