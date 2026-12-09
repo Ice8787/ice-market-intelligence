@@ -1,8 +1,72 @@
 [
   {
+    "id": "category-sverige-teknik",
+    "type": "Sektorkluster",
+    "title": "50 insiderköp inom Teknik · Sverige",
+    "description": "Flera rapporterade köp i samma marknad och breda kategori. Verifiera branschklassning, tidssamband och bolagsspecifika orsaker.",
+    "categories": [
+      "Sverige",
+      "Teknik"
+    ],
+    "trade_ids": [
+      "2037cd4c3a5be8ba87",
+      "1cfd074af641bcc0bb",
+      "f0af4f79f9f02a7379",
+      "f29ba2ea4951cfedc5",
+      "12d8bbdd41af98346a",
+      "f53ec2e9a9dcbe9ee6",
+      "3ea5137a025d232b08",
+      "2bdf29d0e3be202e79",
+      "7664e29db49b397c61",
+      "a1a53acf1ea68b2f92",
+      "1789c51493847d1817",
+      "456b3e0fbd417dc35c",
+      "7e7ea2efa38810f9a5",
+      "d375aa76a054d88c7e",
+      "c4fd57209b0c459429",
+      "cf5b6b614f4c178efd",
+      "7fc4f99045e376fc23",
+      "665beb69a63d37e999",
+      "66c5dbee4ab65e9663",
+      "ecce0e1007412b527a",
+      "61544c524a5470c5b4",
+      "41932f598c781e4da3",
+      "7f463deec4f88409d4",
+      "0c0062e25735e363e0",
+      "0a1c73f0bc20063595",
+      "1de045d640709c6bc8",
+      "053a047608c8f89a20",
+      "6ec7b8abbbfc158163",
+      "af571b5c14239a1873",
+      "bf8132c5a86bf8e33d",
+      "c097ffd6f993b26986",
+      "f3a8bd8c47c1431fad",
+      "7dd1505a011f01ed06",
+      "1003e9b0b6e387ad8d",
+      "e029e53978f6c6da47",
+      "c025181900739e20a6",
+      "01e3db649ceca7dd1f",
+      "724cef6b3275977936",
+      "0a5bdb8755d56f2af8",
+      "01d83701f779ce9c61",
+      "fe94636002e11b5cce",
+      "c2429ca643eae1b03c",
+      "e52b253511ba81c793",
+      "09c812b88703901544",
+      "3dfb82cfb9af9bbbe6",
+      "56a527986bfe262694",
+      "f7ef47ddc3c5a8bac4",
+      "83e3d377be4610bc4a",
+      "b924ce5702d9fe90b9",
+      "0718acba193bfff358"
+    ],
+    "trade_count": 50,
+    "median_return_90d": null
+  },
+  {
     "id": "category-sverige-hälsa",
     "type": "Sektorkluster",
-    "title": "107 insiderköp inom Hälsa · Sverige",
+    "title": "111 insiderköp inom Hälsa · Sverige",
     "description": "Flera rapporterade köp i samma marknad och breda kategori. Verifiera branschklassning, tidssamband och bolagsspecifika orsaker.",
     "categories": [
       "Sverige",
@@ -10,9 +74,13 @@
     ],
     "trade_ids": [
       "3ff5134a176620460c",
+      "6f70341a7e0f479023",
+      "f9f9cbbd0c2ad5d1f8",
+      "0eb01edfc59e083267",
       "c7d38f8809d8035823",
       "b6ba43891e016d3dfb",
       "affcd024e73ba481cc",
+      "69059f23badc821fc8",
       "a5c292fbb09cecc509",
       "a543539ab21c1292e9",
       "69eb9a364835a5cea3",
@@ -117,7 +185,7 @@
       "fd0aa2bffad2c71089",
       "43b08354d57d355e14"
     ],
-    "trade_count": 107,
+    "trade_count": 111,
     "median_return_90d": null
   },
   {
@@ -185,67 +253,6 @@
       "5f043530bc9ad5acff"
     ],
     "trade_count": 53,
-    "median_return_90d": null
-  },
-  {
-    "id": "category-sverige-teknik",
-    "type": "Sektorkluster",
-    "title": "47 insiderköp inom Teknik · Sverige",
-    "description": "Flera rapporterade köp i samma marknad och breda kategori. Verifiera branschklassning, tidssamband och bolagsspecifika orsaker.",
-    "categories": [
-      "Sverige",
-      "Teknik"
-    ],
-    "trade_ids": [
-      "f0af4f79f9f02a7379",
-      "f29ba2ea4951cfedc5",
-      "f53ec2e9a9dcbe9ee6",
-      "3ea5137a025d232b08",
-      "2bdf29d0e3be202e79",
-      "7664e29db49b397c61",
-      "a1a53acf1ea68b2f92",
-      "1789c51493847d1817",
-      "456b3e0fbd417dc35c",
-      "7e7ea2efa38810f9a5",
-      "d375aa76a054d88c7e",
-      "c4fd57209b0c459429",
-      "cf5b6b614f4c178efd",
-      "7fc4f99045e376fc23",
-      "665beb69a63d37e999",
-      "66c5dbee4ab65e9663",
-      "ecce0e1007412b527a",
-      "61544c524a5470c5b4",
-      "41932f598c781e4da3",
-      "7f463deec4f88409d4",
-      "0c0062e25735e363e0",
-      "0a1c73f0bc20063595",
-      "1de045d640709c6bc8",
-      "053a047608c8f89a20",
-      "6ec7b8abbbfc158163",
-      "af571b5c14239a1873",
-      "bf8132c5a86bf8e33d",
-      "c097ffd6f993b26986",
-      "f3a8bd8c47c1431fad",
-      "7dd1505a011f01ed06",
-      "1003e9b0b6e387ad8d",
-      "e029e53978f6c6da47",
-      "c025181900739e20a6",
-      "01e3db649ceca7dd1f",
-      "724cef6b3275977936",
-      "0a5bdb8755d56f2af8",
-      "01d83701f779ce9c61",
-      "fe94636002e11b5cce",
-      "c2429ca643eae1b03c",
-      "e52b253511ba81c793",
-      "09c812b88703901544",
-      "3dfb82cfb9af9bbbe6",
-      "56a527986bfe262694",
-      "f7ef47ddc3c5a8bac4",
-      "83e3d377be4610bc4a",
-      "b924ce5702d9fe90b9",
-      "0718acba193bfff358"
-    ],
-    "trade_count": 47,
     "median_return_90d": null
   },
   {
@@ -659,7 +666,7 @@
       "6aa4ebbac47f25ff60"
     ],
     "trade_count": 39,
-    "median_return_90d": 6.77
+    "median_return_90d": 4.475
   },
   {
     "id": "category-usa-finans",
@@ -695,7 +702,7 @@
       "4ac7548e632e65ec2d"
     ],
     "trade_count": 22,
-    "median_return_90d": 7.25
+    "median_return_90d": null
   },
   {
     "id": "category-usa-konsument",
@@ -778,7 +785,7 @@
       "a1df676d93eac603e0"
     ],
     "trade_count": 31,
-    "median_return_90d": 8.14
+    "median_return_90d": null
   },
   {
     "id": "category-usa-transport",
@@ -800,7 +807,7 @@
       "d26992b3f2a55d35d5"
     ],
     "trade_count": 8,
-    "median_return_90d": -2.2649999999999997
+    "median_return_90d": null
   },
   {
     "id": "category-usa-industri",
@@ -828,7 +835,7 @@
       "1283f539be929d3b34"
     ],
     "trade_count": 14,
-    "median_return_90d": 33.9
+    "median_return_90d": null
   },
   {
     "id": "category-usa-energi",
