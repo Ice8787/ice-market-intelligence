@@ -835,12 +835,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "d1e93d1f4af83b",
-    "name": "Mikael Kubista",
+    "id": "e7b2efc3b34389",
+    "name": "Göran Näsholm",
     "person_type": "corporate_insider",
-    "primary_role": "Styrelseledamot",
+    "primary_role": "Styrelseordförande",
     "categories": [
-      "Hälsa"
+      "Teknik"
     ],
     "history": {
       "tracked_buys": 2,
@@ -851,12 +851,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "e7b2efc3b34389",
-    "name": "Göran Näsholm",
+    "id": "d1e93d1f4af83b",
+    "name": "Mikael Kubista",
     "person_type": "corporate_insider",
-    "primary_role": "Styrelseordförande",
+    "primary_role": "Styrelseledamot",
     "categories": [
-      "Teknik"
+      "Hälsa"
     ],
     "history": {
       "tracked_buys": 2,
@@ -1027,12 +1027,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "8440ae508f5574",
-    "name": "Zubizuri AB",
+    "id": "568eb05361f470",
+    "name": "Magnus Trollius",
     "person_type": "corporate_insider",
     "primary_role": "Styrelseledamot",
     "categories": [
-      "Industri"
+      "Teknik"
     ],
     "history": {
       "tracked_buys": 2,
@@ -1043,12 +1043,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "568eb05361f470",
-    "name": "Magnus Trollius",
+    "id": "8440ae508f5574",
+    "name": "Zubizuri AB",
     "person_type": "corporate_insider",
     "primary_role": "Styrelseledamot",
     "categories": [
-      "Teknik"
+      "Industri"
     ],
     "history": {
       "tracked_buys": 2,
@@ -1414,6 +1414,22 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
+    "id": "876ca1525fb879",
+    "name": "Oscar Rolfsson",
+    "person_type": "corporate_insider",
+    "primary_role": "Styrelseledamot",
+    "categories": [
+      "Teknik"
+    ],
+    "history": {
+      "tracked_buys": 1,
+      "positive_90d_rate": 0,
+      "median_return_90d": null,
+      "median_excess_90d": null
+    },
+    "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
+  },
+  {
     "id": "d70a1c2ab0fec7",
     "name": "Anders Ekblom",
     "person_type": "corporate_insider",
@@ -1430,10 +1446,10 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "876ca1525fb879",
-    "name": "Oscar Rolfsson",
+    "id": "704b7926d4db38",
+    "name": "Karin Mari Bohlin Rosenthal",
     "person_type": "corporate_insider",
-    "primary_role": "Styrelseledamot",
+    "primary_role": "Ekonomichef/finanschef/finansdirektör",
     "categories": [
       "Teknik"
     ],
@@ -1452,22 +1468,6 @@
     "primary_role": "Annan ledande befattningshavare",
     "categories": [
       "Industri"
-    ],
-    "history": {
-      "tracked_buys": 1,
-      "positive_90d_rate": 0,
-      "median_return_90d": null,
-      "median_excess_90d": null
-    },
-    "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
-  },
-  {
-    "id": "704b7926d4db38",
-    "name": "Karin Mari Bohlin Rosenthal",
-    "person_type": "corporate_insider",
-    "primary_role": "Ekonomichef/finanschef/finansdirektör",
-    "categories": [
-      "Teknik"
     ],
     "history": {
       "tracked_buys": 1,
@@ -1798,12 +1798,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "358c48aac9e858",
-    "name": "Mathias Skalmstad",
+    "id": "8414bb4a95074a",
+    "name": "Mikael Sorensen",
     "person_type": "corporate_insider",
-    "primary_role": "Ekonomichef/finanschef/finansdirektör",
+    "primary_role": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
     "categories": [
-      "Hälsa"
+      "Teknik"
     ],
     "history": {
       "tracked_buys": 1,
@@ -1814,12 +1814,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "8414bb4a95074a",
-    "name": "Mikael Sorensen",
+    "id": "358c48aac9e858",
+    "name": "Mathias Skalmstad",
     "person_type": "corporate_insider",
-    "primary_role": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
+    "primary_role": "Ekonomichef/finanschef/finansdirektör",
     "categories": [
-      "Teknik"
+      "Hälsa"
     ],
     "history": {
       "tracked_buys": 1,
@@ -2694,6 +2694,22 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
+    "id": "fee120bd9d96f7",
+    "name": "Anders Forsén",
+    "person_type": "corporate_insider",
+    "primary_role": "Styrelseledamot",
+    "categories": [
+      "Teknik"
+    ],
+    "history": {
+      "tracked_buys": 1,
+      "positive_90d_rate": 0,
+      "median_return_90d": null,
+      "median_excess_90d": null
+    },
+    "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
+  },
+  {
     "id": "d01f27257d449c",
     "name": "Fredrik Alpsten",
     "person_type": "corporate_insider",
@@ -2716,22 +2732,6 @@
     "primary_role": "Styrelseordförande",
     "categories": [
       "Hälsa"
-    ],
-    "history": {
-      "tracked_buys": 1,
-      "positive_90d_rate": 0,
-      "median_return_90d": null,
-      "median_excess_90d": null
-    },
-    "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
-  },
-  {
-    "id": "fee120bd9d96f7",
-    "name": "Anders Forsén",
-    "person_type": "corporate_insider",
-    "primary_role": "Styrelseledamot",
-    "categories": [
-      "Teknik"
     ],
     "history": {
       "tracked_buys": 1,
