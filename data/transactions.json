@@ -1664,6 +1664,66 @@
     "is_demo": false
   },
   {
+    "id": "737df70d2c2e95f53c",
+    "person_id": "0e641ab21b6233",
+    "person_name": "Hans Andréasson",
+    "person_role": "Styrelseordförande",
+    "person_type": "corporate_insider",
+    "issuer_cik": "",
+    "company": "Sustainable Energy Solutions Sweden Holding AB",
+    "ticker": "SE0011643980",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 100000.0,
+    "category": "Energi",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "reporting_delay_days": 3,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 100000000.0,
+    "purchase_price": 0.001,
+    "value_usd": 0.0,
+    "score": 55,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Betydande transaktionsvärde",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 0.001,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Energi",
+      "Styrelseordförande",
+      "Förvärv",
+      "närstående"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E373-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
     "id": "3fce169b5ea80d5663",
     "person_id": "f44faaa9691bbc",
     "person_name": "Karl Kristian Bergman Jensen",
@@ -2018,66 +2078,6 @@
     ],
     "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
     "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E346-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
-    "id": "737df70d2c2e95f53c",
-    "person_id": "0e641ab21b6233",
-    "person_name": "Hans Andréasson",
-    "person_role": "Styrelseordförande",
-    "person_type": "corporate_insider",
-    "issuer_cik": "",
-    "company": "Sustainable Energy Solutions Sweden Holding AB",
-    "ticker": "SE0011643980",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 100000.0,
-    "category": "Energi",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-12-04",
-    "filing_date": "2026-12-07",
-    "reporting_delay_days": 3,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 100000000.0,
-    "purchase_price": 0.001,
-    "value_usd": 0.0,
-    "score": 55,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Betydande transaktionsvärde",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 0.001,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Energi",
-      "Styrelseordförande",
-      "Förvärv",
-      "närstående"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E373-1?s%C3%B6kfunktion=Insyn",
     "is_demo": false
   },
   {
@@ -2497,6 +2497,66 @@
     "is_demo": false
   },
   {
+    "id": "5c8c59ae8d85adb4d3",
+    "person_id": "0e641ab21b6233",
+    "person_name": "Hans Andréasson",
+    "person_role": "Styrelseordförande",
+    "person_type": "corporate_insider",
+    "issuer_cik": "",
+    "company": "Sustainable Energy Soltions Sweden Holding AB",
+    "ticker": "SE0011643980",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 100000.0,
+    "category": "Energi",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-03",
+    "reporting_delay_days": 0,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 100000000.0,
+    "purchase_price": 0.001,
+    "value_usd": 0.0,
+    "score": 55,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Betydande transaktionsvärde",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 0.001,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Energi",
+      "Styrelseordförande",
+      "Förvärv",
+      "närstående"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E319-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
     "id": "3ea5137a025d232b08",
     "person_id": "910dc4c725dad9",
     "person_name": "Vickram Vathulya",
@@ -2850,66 +2910,6 @@
     ],
     "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
     "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E335-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
-    "id": "5c8c59ae8d85adb4d3",
-    "person_id": "0e641ab21b6233",
-    "person_name": "Hans Andréasson",
-    "person_role": "Styrelseordförande",
-    "person_type": "corporate_insider",
-    "issuer_cik": "",
-    "company": "Sustainable Energy Soltions Sweden Holding AB",
-    "ticker": "SE0011643980",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 100000.0,
-    "category": "Energi",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-12-03",
-    "filing_date": "2026-12-03",
-    "reporting_delay_days": 0,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 100000000.0,
-    "purchase_price": 0.001,
-    "value_usd": 0.0,
-    "score": 55,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Betydande transaktionsvärde",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 0.001,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Energi",
-      "Styrelseordförande",
-      "Förvärv",
-      "närstående"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E319-1?s%C3%B6kfunktion=Insyn",
     "is_demo": false
   },
   {
@@ -6668,6 +6668,124 @@
     "is_demo": false
   },
   {
+    "id": "faf8d8e20f891e53e4",
+    "person_id": "b180741f61c745",
+    "person_name": "Timo Petteri Saarinen",
+    "person_role": "Styrelseordförande",
+    "person_type": "corporate_insider",
+    "issuer_cik": "",
+    "company": "Soltech Energy Sweden AB (publ)",
+    "ticker": "SE0005392537",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 47500.0,
+    "category": "Energi",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-11-20",
+    "filing_date": "2026-11-20",
+    "reporting_delay_days": 0,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 1000000.0,
+    "purchase_price": 0.0475,
+    "value_usd": 0.0,
+    "score": 47,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 0.0475,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Energi",
+      "Styrelseordförande",
+      "Förvärv",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D976-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
+    "id": "238c2d1761fa5a14dc",
+    "person_id": "b180741f61c745",
+    "person_name": "Timo Petteri Saarinen",
+    "person_role": "Styrelseordförande",
+    "person_type": "corporate_insider",
+    "issuer_cik": "",
+    "company": "Soltech Energy Sweden AB (publ)",
+    "ticker": "SE0005392537",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 45000.0,
+    "category": "Energi",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-11-20",
+    "filing_date": "2026-11-20",
+    "reporting_delay_days": 0,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 1000000.0,
+    "purchase_price": 0.045,
+    "value_usd": 0.0,
+    "score": 47,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 0.045,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Energi",
+      "Styrelseordförande",
+      "Förvärv",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D976-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
     "id": "6a493c454a7604498e",
     "person_id": "f44faaa9691bbc",
     "person_name": "Karl Kristian Bergman Jensen",
@@ -7259,124 +7377,6 @@
     "is_demo": false
   },
   {
-    "id": "faf8d8e20f891e53e4",
-    "person_id": "b180741f61c745",
-    "person_name": "Timo Petteri Saarinen",
-    "person_role": "Styrelseordförande",
-    "person_type": "corporate_insider",
-    "issuer_cik": "",
-    "company": "Soltech Energy Sweden AB (publ)",
-    "ticker": "SE0005392537",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 47500.0,
-    "category": "Energi",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-11-20",
-    "filing_date": "2026-11-20",
-    "reporting_delay_days": 0,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 1000000.0,
-    "purchase_price": 0.0475,
-    "value_usd": 0.0,
-    "score": 47,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 0.0475,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Energi",
-      "Styrelseordförande",
-      "Förvärv",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D976-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
-    "id": "238c2d1761fa5a14dc",
-    "person_id": "b180741f61c745",
-    "person_name": "Timo Petteri Saarinen",
-    "person_role": "Styrelseordförande",
-    "person_type": "corporate_insider",
-    "issuer_cik": "",
-    "company": "Soltech Energy Sweden AB (publ)",
-    "ticker": "SE0005392537",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 45000.0,
-    "category": "Energi",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-11-20",
-    "filing_date": "2026-11-20",
-    "reporting_delay_days": 0,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 1000000.0,
-    "purchase_price": 0.045,
-    "value_usd": 0.0,
-    "score": 47,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 0.045,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Energi",
-      "Styrelseordförande",
-      "Förvärv",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D976-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
     "id": "dc07d46c1037bedb9c",
     "person_id": "089ad5ca8e18f9",
     "person_name": "Karl-Johan Persson",
@@ -7553,6 +7553,65 @@
     ],
     "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
     "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D980-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
+    "id": "21bdcd702b73348987",
+    "person_id": "b180741f61c745",
+    "person_name": "Timo Petteri Saarinen",
+    "person_role": "Styrelseordförande",
+    "person_type": "corporate_insider",
+    "issuer_cik": "",
+    "company": "Soltech Energy Sweden AB (publ)",
+    "ticker": "SE0005392537",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 50000.0,
+    "category": "Energi",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-11-19",
+    "filing_date": "2026-11-20",
+    "reporting_delay_days": 1,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 1000000.0,
+    "purchase_price": 0.05,
+    "value_usd": 0.0,
+    "score": 47,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 0.05,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Energi",
+      "Styrelseordförande",
+      "Förvärv",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D976-1?s%C3%B6kfunktion=Insyn",
     "is_demo": false
   },
   {
@@ -7791,65 +7850,6 @@
     ],
     "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
     "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D945-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
-    "id": "21bdcd702b73348987",
-    "person_id": "b180741f61c745",
-    "person_name": "Timo Petteri Saarinen",
-    "person_role": "Styrelseordförande",
-    "person_type": "corporate_insider",
-    "issuer_cik": "",
-    "company": "Soltech Energy Sweden AB (publ)",
-    "ticker": "SE0005392537",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 50000.0,
-    "category": "Energi",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-11-19",
-    "filing_date": "2026-11-20",
-    "reporting_delay_days": 1,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 1000000.0,
-    "purchase_price": 0.05,
-    "value_usd": 0.0,
-    "score": 47,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 0.05,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Energi",
-      "Styrelseordförande",
-      "Förvärv",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D976-1?s%C3%B6kfunktion=Insyn",
     "is_demo": false
   },
   {
@@ -22490,6 +22490,65 @@
     "is_demo": false
   },
   {
+    "id": "3c415dc61801e31fcd",
+    "person_id": "b180741f61c745",
+    "person_name": "Timo Petteri Saarinen",
+    "person_role": "Styrelseordförande",
+    "person_type": "corporate_insider",
+    "issuer_cik": "",
+    "company": "Soltech Energy Sweden AB (publ)",
+    "ticker": "SE0005392537",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 41887.97,
+    "category": "Energi",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-10-05",
+    "filing_date": "2026-10-05",
+    "reporting_delay_days": 0,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 741380.0,
+    "purchase_price": 0.0565,
+    "value_usd": 0.0,
+    "score": 47,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 0.0565,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Energi",
+      "Styrelseordförande",
+      "Förvärv",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C960-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
     "id": "cb3df03770ac38fc00",
     "person_id": "a7cc3a529b7e2a",
     "person_name": "Richard Ding",
@@ -22787,65 +22846,6 @@
     ],
     "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
     "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D018-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
-    "id": "3c415dc61801e31fcd",
-    "person_id": "b180741f61c745",
-    "person_name": "Timo Petteri Saarinen",
-    "person_role": "Styrelseordförande",
-    "person_type": "corporate_insider",
-    "issuer_cik": "",
-    "company": "Soltech Energy Sweden AB (publ)",
-    "ticker": "SE0005392537",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 41887.97,
-    "category": "Energi",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-10-05",
-    "filing_date": "2026-10-05",
-    "reporting_delay_days": 0,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 741380.0,
-    "purchase_price": 0.0565,
-    "value_usd": 0.0,
-    "score": 47,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 0.0565,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Energi",
-      "Styrelseordförande",
-      "Förvärv",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C960-1?s%C3%B6kfunktion=Insyn",
     "is_demo": false
   },
   {
@@ -23264,125 +23264,6 @@
     ],
     "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
     "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C947-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
-    "id": "77c2821a983fd76b48",
-    "person_id": "4d6b0da5750d67",
-    "person_name": "Bent Frandsen",
-    "person_role": "Verkställande direktör (VD)",
-    "person_type": "business_leader",
-    "issuer_cik": "",
-    "company": "Expres2ion Biotech Holding AB",
-    "ticker": "SE0023261292",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 14280.0,
-    "category": "Hälsa",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-10-01",
-    "filing_date": "2026-10-02",
-    "reporting_delay_days": 1,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 12000.0,
-    "purchase_price": 1.19,
-    "value_usd": 0.0,
-    "score": 47,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 1.19,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Hälsa",
-      "Verkställande direktör (VD)",
-      "Förvärv",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C914-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
-    "id": "7d43fb64b7873b1b90",
-    "person_id": "a7cc3a529b7e2a",
-    "person_name": "Richard Ding",
-    "person_role": "Styrelseledamot",
-    "person_type": "corporate_insider",
-    "issuer_cik": "",
-    "company": "Moberg Pharma AB (publ)",
-    "ticker": "SE0003613090",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 661110.36,
-    "category": "Hälsa",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-10-01",
-    "filing_date": "2026-10-06",
-    "reporting_delay_days": 5,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "sell",
-    "transaction_code": "S",
-    "shares": 59667.0,
-    "purchase_price": 11.08,
-    "value_usd": 0.0,
-    "score": 33,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppen marknadsförsäljning",
-      "Betydande transaktionsvärde",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 11.08,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Hälsa",
-      "Styrelseledamot",
-      "Avyttring",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C989-1?s%C3%B6kfunktion=Insyn",
     "is_demo": false
   },
   {
@@ -23864,6 +23745,125 @@
     "is_demo": false
   },
   {
+    "id": "77c2821a983fd76b48",
+    "person_id": "4d6b0da5750d67",
+    "person_name": "Bent Frandsen",
+    "person_role": "Verkställande direktör (VD)",
+    "person_type": "business_leader",
+    "issuer_cik": "",
+    "company": "Expres2ion Biotech Holding AB",
+    "ticker": "SE0023261292",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 14280.0,
+    "category": "Hälsa",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-10-01",
+    "filing_date": "2026-10-02",
+    "reporting_delay_days": 1,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 12000.0,
+    "purchase_price": 1.19,
+    "value_usd": 0.0,
+    "score": 47,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 1.19,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Hälsa",
+      "Verkställande direktör (VD)",
+      "Förvärv",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C914-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
+    "id": "7d43fb64b7873b1b90",
+    "person_id": "a7cc3a529b7e2a",
+    "person_name": "Richard Ding",
+    "person_role": "Styrelseledamot",
+    "person_type": "corporate_insider",
+    "issuer_cik": "",
+    "company": "Moberg Pharma AB (publ)",
+    "ticker": "SE0003613090",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 661110.36,
+    "category": "Hälsa",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-10-01",
+    "filing_date": "2026-10-06",
+    "reporting_delay_days": 5,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "sell",
+    "transaction_code": "S",
+    "shares": 59667.0,
+    "purchase_price": 11.08,
+    "value_usd": 0.0,
+    "score": 33,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppen marknadsförsäljning",
+      "Betydande transaktionsvärde",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 11.08,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Hälsa",
+      "Styrelseledamot",
+      "Avyttring",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C989-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
     "id": "e054d3e71084c3dc9d",
     "person_id": "2ad7818f5ca059",
     "person_name": "Fredrik Strömholm",
@@ -24282,6 +24282,65 @@
     "is_demo": false
   },
   {
+    "id": "cc01af8714a171ada9",
+    "person_id": "6715aa11ffa7aa",
+    "person_name": "Jovitech Invest AB",
+    "person_role": "Styrelseordförande",
+    "person_type": "corporate_insider",
+    "issuer_cik": "",
+    "company": "Biofrigas Sweden AB (publ)",
+    "ticker": "SE0014262887",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 16960.0,
+    "category": "Energi",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-09-28",
+    "filing_date": "2026-09-28",
+    "reporting_delay_days": 0,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 100000.0,
+    "purchase_price": 0.1696,
+    "value_usd": 0.0,
+    "score": 47,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 0.1696,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Energi",
+      "Styrelseordförande",
+      "Förvärv",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C773-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
     "id": "30ed3ad4d2798f682e",
     "person_id": "aabf7724848437",
     "person_name": "Blake Leitch",
@@ -24399,65 +24458,6 @@
     ],
     "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
     "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C791-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
-    "id": "cc01af8714a171ada9",
-    "person_id": "6715aa11ffa7aa",
-    "person_name": "Jovitech Invest AB",
-    "person_role": "Styrelseordförande",
-    "person_type": "corporate_insider",
-    "issuer_cik": "",
-    "company": "Biofrigas Sweden AB (publ)",
-    "ticker": "SE0014262887",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 16960.0,
-    "category": "Energi",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-09-28",
-    "filing_date": "2026-09-28",
-    "reporting_delay_days": 0,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 100000.0,
-    "purchase_price": 0.1696,
-    "value_usd": 0.0,
-    "score": 47,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 0.1696,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Energi",
-      "Styrelseordförande",
-      "Förvärv",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C773-1?s%C3%B6kfunktion=Insyn",
     "is_demo": false
   },
   {
@@ -24637,6 +24637,124 @@
     ],
     "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
     "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C793-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
+    "id": "d8351b53e25aceea62",
+    "person_id": "6715aa11ffa7aa",
+    "person_name": "Jovitech Invest AB",
+    "person_role": "Styrelseordförande",
+    "person_type": "corporate_insider",
+    "issuer_cik": "",
+    "company": "Biofrigas Sweden AB (publ)",
+    "ticker": "SE0014262887",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 16600.0,
+    "category": "Energi",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-09-25",
+    "filing_date": "2026-09-28",
+    "reporting_delay_days": 3,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 100000.0,
+    "purchase_price": 0.166,
+    "value_usd": 0.0,
+    "score": 47,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 0.166,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Energi",
+      "Styrelseordförande",
+      "Förvärv",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C756-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
+    "id": "1ee07b386addc5e21b",
+    "person_id": "6715aa11ffa7aa",
+    "person_name": "Jovitech Invest AB",
+    "person_role": "Styrelseordförande",
+    "person_type": "corporate_insider",
+    "issuer_cik": "",
+    "company": "Biofrigas Sweden AB (publ)",
+    "ticker": "SE0014262887",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 16200.0,
+    "category": "Energi",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-09-25",
+    "filing_date": "2026-09-28",
+    "reporting_delay_days": 3,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 100000.0,
+    "purchase_price": 0.162,
+    "value_usd": 0.0,
+    "score": 47,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 0.162,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Energi",
+      "Styrelseordförande",
+      "Förvärv",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C756-1?s%C3%B6kfunktion=Insyn",
     "is_demo": false
   },
   {
@@ -25058,124 +25176,6 @@
     "is_demo": false
   },
   {
-    "id": "d8351b53e25aceea62",
-    "person_id": "6715aa11ffa7aa",
-    "person_name": "Jovitech Invest AB",
-    "person_role": "Styrelseordförande",
-    "person_type": "corporate_insider",
-    "issuer_cik": "",
-    "company": "Biofrigas Sweden AB (publ)",
-    "ticker": "SE0014262887",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 16600.0,
-    "category": "Energi",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-09-25",
-    "filing_date": "2026-09-28",
-    "reporting_delay_days": 3,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 100000.0,
-    "purchase_price": 0.166,
-    "value_usd": 0.0,
-    "score": 47,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 0.166,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Energi",
-      "Styrelseordförande",
-      "Förvärv",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C756-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
-    "id": "1ee07b386addc5e21b",
-    "person_id": "6715aa11ffa7aa",
-    "person_name": "Jovitech Invest AB",
-    "person_role": "Styrelseordförande",
-    "person_type": "corporate_insider",
-    "issuer_cik": "",
-    "company": "Biofrigas Sweden AB (publ)",
-    "ticker": "SE0014262887",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 16200.0,
-    "category": "Energi",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-09-25",
-    "filing_date": "2026-09-28",
-    "reporting_delay_days": 3,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 100000.0,
-    "purchase_price": 0.162,
-    "value_usd": 0.0,
-    "score": 47,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 0.162,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Energi",
-      "Styrelseordförande",
-      "Förvärv",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C756-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
     "id": "2f6dfc250ee31adeba",
     "person_id": "089ad5ca8e18f9",
     "person_name": "Karl-Johan Persson",
@@ -25412,6 +25412,65 @@
     ],
     "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
     "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C782-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
+    "id": "e8b193cbcfa6305a75",
+    "person_id": "6715aa11ffa7aa",
+    "person_name": "Jovitech Invest AB",
+    "person_role": "Styrelseordförande",
+    "person_type": "corporate_insider",
+    "issuer_cik": "",
+    "company": "Biofrigas Sweden AB (publ)",
+    "ticker": "SE0014262887",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 16280.0,
+    "category": "Energi",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-09-24",
+    "filing_date": "2026-09-24",
+    "reporting_delay_days": 0,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 100000.0,
+    "purchase_price": 0.1628,
+    "value_usd": 0.0,
+    "score": 47,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 0.1628,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Energi",
+      "Styrelseordförande",
+      "Förvärv",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C675-1?s%C3%B6kfunktion=Insyn",
     "is_demo": false
   },
   {
@@ -25715,65 +25774,6 @@
     "is_demo": false
   },
   {
-    "id": "e8b193cbcfa6305a75",
-    "person_id": "6715aa11ffa7aa",
-    "person_name": "Jovitech Invest AB",
-    "person_role": "Styrelseordförande",
-    "person_type": "corporate_insider",
-    "issuer_cik": "",
-    "company": "Biofrigas Sweden AB (publ)",
-    "ticker": "SE0014262887",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 16280.0,
-    "category": "Energi",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-09-24",
-    "filing_date": "2026-09-24",
-    "reporting_delay_days": 0,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 100000.0,
-    "purchase_price": 0.1628,
-    "value_usd": 0.0,
-    "score": 47,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 0.1628,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Energi",
-      "Styrelseordförande",
-      "Förvärv",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C675-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
     "id": "c8206cbabaf3d4e027",
     "person_id": "089ad5ca8e18f9",
     "person_name": "Karl-Johan Persson",
@@ -26011,6 +26011,65 @@
     ],
     "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
     "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C764-2?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
+    "id": "38e7c39fb43485e2e7",
+    "person_id": "6715aa11ffa7aa",
+    "person_name": "Jovitech Invest AB",
+    "person_role": "Styrelseordförande",
+    "person_type": "corporate_insider",
+    "issuer_cik": "",
+    "company": "Biofrigas Sweden AB (publ)",
+    "ticker": "SE0014262887",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 16000.0,
+    "category": "Energi",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-09-23",
+    "filing_date": "2026-09-24",
+    "reporting_delay_days": 1,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 100000.0,
+    "purchase_price": 0.16,
+    "value_usd": 0.0,
+    "score": 47,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 0.16,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Energi",
+      "Styrelseordförande",
+      "Förvärv",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C675-1?s%C3%B6kfunktion=Insyn",
     "is_demo": false
   },
   {
@@ -26369,65 +26428,6 @@
     ],
     "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
     "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C663-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
-    "id": "38e7c39fb43485e2e7",
-    "person_id": "6715aa11ffa7aa",
-    "person_name": "Jovitech Invest AB",
-    "person_role": "Styrelseordförande",
-    "person_type": "corporate_insider",
-    "issuer_cik": "",
-    "company": "Biofrigas Sweden AB (publ)",
-    "ticker": "SE0014262887",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 16000.0,
-    "category": "Energi",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-09-23",
-    "filing_date": "2026-09-24",
-    "reporting_delay_days": 1,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 100000.0,
-    "purchase_price": 0.16,
-    "value_usd": 0.0,
-    "score": 47,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 0.16,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Energi",
-      "Styrelseordförande",
-      "Förvärv",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C675-1?s%C3%B6kfunktion=Insyn",
     "is_demo": false
   },
   {
@@ -29179,65 +29179,6 @@
     "is_demo": false
   },
   {
-    "id": "d3881b0b28e7b367bd",
-    "person_id": "b1b3c0334d886a",
-    "person_name": "Sebastien Bollue",
-    "person_role": "Verkställande direktör (VD)",
-    "person_type": "business_leader",
-    "issuer_cik": "",
-    "company": "Redsense Medical AB (publ)",
-    "ticker": "SE0006965158",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 39044.25,
-    "category": "Hälsa",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-09-09",
-    "filing_date": "2026-09-09",
-    "reporting_delay_days": 0,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 15075.0,
-    "purchase_price": 2.59,
-    "value_usd": 0.0,
-    "score": 47,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 2.59,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Hälsa",
-      "Verkställande direktör (VD)",
-      "Förvärv",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C290-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
     "id": "9b578513336cf0f8c5",
     "person_id": "494c26ad52b387",
     "person_name": "Fredrik Sävenstrand",
@@ -29354,6 +29295,65 @@
     ],
     "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
     "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C358-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
+    "id": "d3881b0b28e7b367bd",
+    "person_id": "b1b3c0334d886a",
+    "person_name": "Sebastien Bollue",
+    "person_role": "Verkställande direktör (VD)",
+    "person_type": "business_leader",
+    "issuer_cik": "",
+    "company": "Redsense Medical AB (publ)",
+    "ticker": "SE0006965158",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 39044.25,
+    "category": "Hälsa",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-09-09",
+    "filing_date": "2026-09-09",
+    "reporting_delay_days": 0,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 15075.0,
+    "purchase_price": 2.59,
+    "value_usd": 0.0,
+    "score": 47,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 2.59,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Hälsa",
+      "Verkställande direktör (VD)",
+      "Förvärv",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C290-1?s%C3%B6kfunktion=Insyn",
     "is_demo": false
   },
   {
@@ -36405,126 +36405,6 @@
     "is_demo": false
   },
   {
-    "id": "f7ef47ddc3c5a8bac4",
-    "person_id": "eeac48a1da1563",
-    "person_name": "Peter Gille",
-    "person_role": "Verkställande direktör (VD)",
-    "person_type": "business_leader",
-    "issuer_cik": "",
-    "company": "Micro Systemation AB",
-    "ticker": "SE0000526626",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 751600.0,
-    "category": "Teknik",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-08-25",
-    "filing_date": "2026-08-26",
-    "reporting_delay_days": 1,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "buy",
-    "transaction_code": "P",
-    "shares": 8000.0,
-    "purchase_price": 93.95,
-    "value_usd": 0.0,
-    "score": 55,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppet marknadsköp",
-      "Betydande transaktionsvärde",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 93.95,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Teknik",
-      "Verkställande direktör (VD)",
-      "Förvärv",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004B853-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
-    "id": "636b2d051b86080be6",
-    "person_id": "eeac48a1da1563",
-    "person_name": "Peter Gille",
-    "person_role": "Verkställande direktör (VD)",
-    "person_type": "business_leader",
-    "issuer_cik": "",
-    "company": "Micro Systemation AB",
-    "ticker": "SE0000526626",
-    "market": "Sverige",
-    "country": "SE",
-    "currency": "SEK",
-    "value_local": 748800.0,
-    "category": "Teknik",
-    "subcategory": "Automatisk namnklassning – verifiera",
-    "transaction_date": "2026-08-25",
-    "filing_date": "2026-08-26",
-    "reporting_delay_days": 1,
-    "disclosure_type": "FI:s insynsregister",
-    "type": "sell",
-    "transaction_code": "S",
-    "shares": 8000.0,
-    "purchase_price": 93.6,
-    "value_usd": 0.0,
-    "score": 33,
-    "signal_label": "Offentlig svensk insynstransaktion",
-    "score_reasons": [
-      "Öppen marknadsförsäljning",
-      "Betydande transaktionsvärde",
-      "Nyligen rapporterad",
-      "Storlekspoäng använder konservativ SEK/USD-normalisering"
-    ],
-    "prices": {
-      "day_minus_7": null,
-      "purchase": 93.6,
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "returns": {
-      "day_1": null,
-      "day_3": null,
-      "day_7": null,
-      "day_30": null,
-      "day_90": null
-    },
-    "benchmark_return_90d": null,
-    "excess_return_90d": null,
-    "pattern_tags": [
-      "Teknik",
-      "Verkställande direktör (VD)",
-      "Avyttring",
-      "egen rapport"
-    ],
-    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
-    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004B853-1?s%C3%B6kfunktion=Insyn",
-    "is_demo": false
-  },
-  {
     "id": "a3f74a330ccef56e52",
     "person_id": "ad1a3d0f6dcb6e",
     "person_name": "Richard Ollerhead",
@@ -37174,6 +37054,126 @@
     ],
     "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
     "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004B942-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
+    "id": "f7ef47ddc3c5a8bac4",
+    "person_id": "eeac48a1da1563",
+    "person_name": "Peter Gille",
+    "person_role": "Verkställande direktör (VD)",
+    "person_type": "business_leader",
+    "issuer_cik": "",
+    "company": "Micro Systemation AB",
+    "ticker": "SE0000526626",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 751600.0,
+    "category": "Teknik",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-08-25",
+    "filing_date": "2026-08-26",
+    "reporting_delay_days": 1,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "buy",
+    "transaction_code": "P",
+    "shares": 8000.0,
+    "purchase_price": 93.95,
+    "value_usd": 0.0,
+    "score": 55,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppet marknadsköp",
+      "Betydande transaktionsvärde",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 93.95,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Teknik",
+      "Verkställande direktör (VD)",
+      "Förvärv",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004B853-1?s%C3%B6kfunktion=Insyn",
+    "is_demo": false
+  },
+  {
+    "id": "636b2d051b86080be6",
+    "person_id": "eeac48a1da1563",
+    "person_name": "Peter Gille",
+    "person_role": "Verkställande direktör (VD)",
+    "person_type": "business_leader",
+    "issuer_cik": "",
+    "company": "Micro Systemation AB",
+    "ticker": "SE0000526626",
+    "market": "Sverige",
+    "country": "SE",
+    "currency": "SEK",
+    "value_local": 748800.0,
+    "category": "Teknik",
+    "subcategory": "Automatisk namnklassning – verifiera",
+    "transaction_date": "2026-08-25",
+    "filing_date": "2026-08-26",
+    "reporting_delay_days": 1,
+    "disclosure_type": "FI:s insynsregister",
+    "type": "sell",
+    "transaction_code": "S",
+    "shares": 8000.0,
+    "purchase_price": 93.6,
+    "value_usd": 0.0,
+    "score": 33,
+    "signal_label": "Offentlig svensk insynstransaktion",
+    "score_reasons": [
+      "Öppen marknadsförsäljning",
+      "Betydande transaktionsvärde",
+      "Nyligen rapporterad",
+      "Storlekspoäng använder konservativ SEK/USD-normalisering"
+    ],
+    "prices": {
+      "day_minus_7": null,
+      "purchase": 93.6,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "returns": {
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
+    },
+    "benchmark_return_90d": null,
+    "excess_return_90d": null,
+    "pattern_tags": [
+      "Teknik",
+      "Verkställande direktör (VD)",
+      "Avyttring",
+      "egen rapport"
+    ],
+    "analysis": "Hämtad från Finansinspektionens offentliga insynsregister. FI publicerar rapportörens uppgifter automatiskt och granskar dem inte före publicering.",
+    "source_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004B853-1?s%C3%B6kfunktion=Insyn",
     "is_demo": false
   },
   {
@@ -42848,25 +42848,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 42.56999969482422,
-      "purchase": 47.68000030517578,
-      "day_1": 47.68000030517578,
-      "day_3": 47.68000030517578,
-      "day_7": 48.16999816894531,
-      "day_30": 53.81999969482422,
-      "day_90": 61.45000076293945
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
-      "day_7": 1.03,
-      "day_30": 12.88,
-      "day_90": 28.88
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 1030.46,
-    "estimated_profit_90d": 2310.54,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -42912,25 +42912,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 89.08999633789062,
-      "purchase": 96.41999816894531,
-      "day_1": 96.41999816894531,
-      "day_3": 96.41999816894531,
-      "day_7": 101.56999969482422,
-      "day_30": 106.27999877929688,
-      "day_90": 105.05000305175781
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
-      "day_7": 5.34,
-      "day_30": 10.23,
-      "day_90": 8.95
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 818.45,
-    "estimated_profit_90d": 716.04,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -42980,7 +42980,7 @@
       "purchase": null,
       "day_1": null,
       "day_3": null,
-      "day_7": 121.26000213623047,
+      "day_7": null,
       "day_30": null,
       "day_90": null
     },
@@ -43296,25 +43296,25 @@
       "Betydande transaktionsvärde"
     ],
     "prices": {
-      "day_minus_7": 4705.7998046875,
-      "purchase": 3742.199951171875,
-      "day_1": 3742.199951171875,
-      "day_3": 4096.7998046875,
-      "day_7": 4096.7998046875,
-      "day_30": 4161.0,
-      "day_90": 5263.5
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 9.48,
-      "day_7": 9.48,
-      "day_30": 11.19,
-      "day_90": 40.65
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 8392.56,
-    "estimated_profit_90d": 30487.7,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -43361,25 +43361,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 50.00299835205078,
-      "purchase": 50.00299835205078,
-      "day_1": 50.00299835205078,
-      "day_3": 50.00299835205078,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": 47.57400131225586,
-      "day_90": 54.073001861572266
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": -4.86,
-      "day_90": 8.14
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": -3645.02,
-    "estimated_profit_90d": 6105.04,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -43556,7 +43556,7 @@
       "purchase": null,
       "day_1": null,
       "day_3": null,
-      "day_7": 39.38999938964844,
+      "day_7": null,
       "day_30": null,
       "day_90": null
     },
@@ -43746,25 +43746,25 @@
       "Stort transaktionsvärde"
     ],
     "prices": {
-      "day_minus_7": 102.91000366210938,
-      "purchase": 102.91000366210938,
-      "day_1": 102.91000366210938,
-      "day_3": 102.91000366210938,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": 92.58000183105469,
-      "day_90": 126.87000274658203
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": -10.04,
-      "day_90": 23.28
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": -17570.05,
-    "estimated_profit_90d": 40740.12,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -43811,24 +43811,24 @@
     ],
     "prices": {
       "day_minus_7": null,
-      "purchase": 13.050000190734863,
-      "day_1": 13.050000190734863,
-      "day_3": 13.050000190734863,
-      "day_7": 13.050000190734863,
-      "day_30": 12.289999961853027,
-      "day_90": 14.130000114440918
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
-      "day_7": 0.0,
-      "day_30": -5.82,
-      "day_90": 8.28
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": -1891.53,
-    "estimated_profit_90d": 2691.04,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -43942,8 +43942,8 @@
       "day_minus_7": null,
       "purchase": null,
       "day_1": null,
-      "day_3": 106.2300033569336,
-      "day_7": 106.2300033569336,
+      "day_3": null,
+      "day_7": null,
       "day_30": null,
       "day_90": null
     },
@@ -44256,13 +44256,13 @@
       "Öppen marknadsförsäljning"
     ],
     "prices": {
-      "day_minus_7": 14.100000381469727,
+      "day_minus_7": null,
       "purchase": null,
       "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 14.710000038146973,
-      "day_90": 13.829999923706055
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
       "day_1": null,
@@ -44320,13 +44320,13 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 40.119998931884766,
+      "day_minus_7": null,
       "purchase": null,
       "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 47.7599983215332,
-      "day_90": 42.689998626708984
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
       "day_1": null,
@@ -44383,13 +44383,13 @@
       "Öppen marknadsförsäljning"
     ],
     "prices": {
-      "day_minus_7": 14.5,
+      "day_minus_7": null,
       "purchase": null,
       "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 15.239999771118164,
-      "day_90": 14.619999885559082
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
       "day_1": null,
@@ -44574,25 +44574,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 25.489999771118164,
-      "purchase": 25.489999771118164,
-      "day_1": 25.489999771118164,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 26.5,
-      "day_90": 25.829999923706055
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 3.96,
-      "day_90": 1.33
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 316.82,
-    "estimated_profit_90d": 106.41,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -44701,25 +44701,25 @@
       "Öppen marknadsförsäljning"
     ],
     "prices": {
-      "day_minus_7": 11.119999885559082,
-      "purchase": 11.119999885559082,
-      "day_1": 11.119999885559082,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 13.050000190734863,
-      "day_90": 11.279999732971191
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 17.36,
-      "day_90": 1.44
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 1388.89,
-    "estimated_profit_90d": 115.21,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -44766,25 +44766,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 45.220001220703125,
-      "purchase": 45.220001220703125,
-      "day_1": 45.220001220703125,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 47.9900016784668,
-      "day_90": 47.81999969482422
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 6.13,
-      "day_90": 5.75
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 4597.53,
-    "estimated_profit_90d": 4312.53,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -44831,25 +44831,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 45.220001220703125,
-      "purchase": 45.220001220703125,
-      "day_1": 45.220001220703125,
-      "day_3": 45.220001220703125,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": 47.9900016784668,
-      "day_90": 47.81999969482422
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": 6.13,
-      "day_90": 5.75
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 1992.28,
-    "estimated_profit_90d": 1868.78,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -44895,25 +44895,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 264.95001220703125,
-      "purchase": 271.489990234375,
-      "day_1": 278.239990234375,
-      "day_3": 278.239990234375,
-      "day_7": 278.239990234375,
-      "day_30": 252.1199951171875,
-      "day_90": 240.27999877929688
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 2.49,
-      "day_3": 2.49,
-      "day_7": 2.49,
-      "day_30": -7.13,
-      "day_90": -11.5
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": -570.44,
-    "estimated_profit_90d": -920.06,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -44958,25 +44958,25 @@
       "Öppen marknadsförsäljning"
     ],
     "prices": {
-      "day_minus_7": 11.119999885559082,
-      "purchase": 11.119999885559082,
-      "day_1": 11.119999885559082,
-      "day_3": 11.119999885559082,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": 13.050000190734863,
-      "day_90": 11.279999732971191
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": 17.36,
-      "day_90": 1.44
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 1388.89,
-    "estimated_profit_90d": 115.21,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -45023,24 +45023,24 @@
     ],
     "prices": {
       "day_minus_7": null,
-      "purchase": 11.119999885559082,
-      "day_1": 11.119999885559082,
-      "day_3": 11.119999885559082,
-      "day_7": 11.119999885559082,
-      "day_30": 13.050000190734863,
-      "day_90": 11.279999732971191
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
-      "day_7": 0.0,
-      "day_30": 17.36,
-      "day_90": 1.44
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 1388.89,
-    "estimated_profit_90d": 115.21,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -45477,25 +45477,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 61.599998474121094,
-      "purchase": 61.599998474121094,
-      "day_1": 61.599998474121094,
-      "day_3": 61.599998474121094,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
       "day_30": null,
-      "day_90": 82.4800033569336
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
       "day_30": null,
-      "day_90": 33.9
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
     "estimated_profit_30d": null,
-    "estimated_profit_90d": 11017.67,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -45541,25 +45541,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 13.069999694824219,
-      "purchase": 13.069999694824219,
-      "day_1": 13.069999694824219,
-      "day_3": 13.069999694824219,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": 11.119999885559082,
-      "day_90": 12.289999961853027
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": -14.92,
-      "day_90": -5.97
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": -1193.67,
-    "estimated_profit_90d": -477.63,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -45672,23 +45672,23 @@
     ],
     "prices": {
       "day_minus_7": null,
-      "purchase": 9.497750282287598,
-      "day_1": 9.497750282287598,
-      "day_3": 9.497750282287598,
-      "day_7": 9.497750282287598,
-      "day_30": 10.614749908447266,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
       "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
-      "day_7": 0.0,
-      "day_30": 11.76,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
+      "day_30": null,
       "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 20580.06,
+    "estimated_profit_30d": null,
     "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
@@ -45739,7 +45739,7 @@
       "purchase": null,
       "day_1": null,
       "day_3": null,
-      "day_7": 91.5999984741211,
+      "day_7": null,
       "day_30": null,
       "day_90": null
     },
@@ -45804,7 +45804,7 @@
       "purchase": null,
       "day_1": null,
       "day_3": null,
-      "day_7": 91.5999984741211,
+      "day_7": null,
       "day_30": null,
       "day_90": null
     },
@@ -45868,7 +45868,7 @@
       "purchase": null,
       "day_1": null,
       "day_3": null,
-      "day_7": 91.5999984741211,
+      "day_7": null,
       "day_30": null,
       "day_90": null
     },
@@ -45929,25 +45929,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 54.560001373291016,
-      "purchase": 54.560001373291016,
-      "day_1": 54.560001373291016,
-      "day_3": 54.560001373291016,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": 54.630001068115234,
-      "day_90": 54.13999938964844
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": 0.13,
-      "day_90": -0.77
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 42.25,
-    "estimated_profit_90d": -250.25,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -46063,7 +46063,7 @@
       "purchase": null,
       "day_1": null,
       "day_3": null,
-      "day_7": 117.41999816894531,
+      "day_7": null,
       "day_30": null,
       "day_90": null
     },
@@ -46510,7 +46510,7 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 290.4800109863281,
+      "day_minus_7": null,
       "purchase": null,
       "day_1": null,
       "day_3": null,
@@ -46575,7 +46575,7 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 290.4800109863281,
+      "day_minus_7": null,
       "purchase": null,
       "day_1": null,
       "day_3": null,
@@ -46639,7 +46639,7 @@
       "Stort transaktionsvärde"
     ],
     "prices": {
-      "day_minus_7": 41.98500061035156,
+      "day_minus_7": null,
       "purchase": null,
       "day_1": null,
       "day_3": null,
@@ -47214,7 +47214,7 @@
       "Stort transaktionsvärde"
     ],
     "prices": {
-      "day_minus_7": 42.380001068115234,
+      "day_minus_7": null,
       "purchase": null,
       "day_1": null,
       "day_3": null,
@@ -47342,7 +47342,7 @@
       "Betydande transaktionsvärde"
     ],
     "prices": {
-      "day_minus_7": 42.380001068115234,
+      "day_minus_7": null,
       "purchase": null,
       "day_1": null,
       "day_3": null,
@@ -50095,7 +50095,7 @@
       "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 62.939998626708984,
+      "day_30": null,
       "day_90": null
     },
     "returns": {
@@ -50282,25 +50282,25 @@
       "Stort transaktionsvärde"
     ],
     "prices": {
-      "day_minus_7": 42.380001068115234,
-      "purchase": 42.380001068115234,
-      "day_1": 42.380001068115234,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 47.81999969482422,
-      "day_90": 47.099998474121094
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 12.84,
-      "day_90": 11.14
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 22470.06,
-    "estimated_profit_90d": 19495.06,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -50540,25 +50540,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 42.380001068115234,
-      "purchase": 42.380001068115234,
-      "day_1": 42.380001068115234,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 47.81999969482422,
-      "day_90": 47.099998474121094
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 12.84,
-      "day_90": 11.14
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 4173.06,
-    "estimated_profit_90d": 3620.56,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -53043,7 +53043,7 @@
       "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 24.8799991607666,
+      "day_30": null,
       "day_90": null
     },
     "returns": {
@@ -53495,7 +53495,7 @@
       "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 117.41999816894531,
+      "day_30": null,
       "day_90": null
     },
     "returns": {
@@ -53555,25 +53555,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 42.380001068115234,
-      "purchase": 42.380001068115234,
-      "day_1": 42.380001068115234,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 47.81999969482422,
-      "day_90": 47.099998474121094
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 12.84,
-      "day_90": 11.14
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 4173.06,
-    "estimated_profit_90d": 3620.56,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -53619,25 +53619,25 @@
       "Stort transaktionsvärde"
     ],
     "prices": {
-      "day_minus_7": 41.98500061035156,
-      "purchase": 41.98500061035156,
-      "day_1": 41.98500061035156,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 41.972999572753906,
-      "day_90": 48.88800048828125
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": -0.03,
-      "day_90": 16.44
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": -52.5,
-    "estimated_profit_90d": 28770.08,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -53683,25 +53683,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 49.29999923706055,
-      "purchase": 49.29999923706055,
-      "day_1": 49.29999923706055,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 54.560001373291016,
-      "day_90": 56.52000045776367
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
+      "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 10.67,
-      "day_90": 14.65
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 853.65,
-    "estimated_profit_90d": 1172.07,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -53944,7 +53944,7 @@
       "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 62.939998626708984,
+      "day_30": null,
       "day_90": null
     },
     "returns": {
@@ -54258,25 +54258,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 12.84000015258789,
-      "purchase": 12.84000015258789,
-      "day_1": 12.84000015258789,
-      "day_3": 12.84000015258789,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": 14.75,
-      "day_90": 14.100000381469727
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": 14.88,
-      "day_90": 9.81
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 1190.47,
-    "estimated_profit_90d": 784.85,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -54322,25 +54322,25 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 13.520000457763672,
-      "purchase": 13.520000457763672,
-      "day_1": 13.520000457763672,
-      "day_3": 13.520000457763672,
+      "day_minus_7": null,
+      "purchase": null,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": 14.020000457763672,
-      "day_90": 14.5
+      "day_30": null,
+      "day_90": null
     },
     "returns": {
-      "day_1": 0.0,
-      "day_3": 0.0,
+      "day_1": null,
+      "day_3": null,
       "day_7": null,
-      "day_30": 3.7,
-      "day_90": 7.25
+      "day_30": null,
+      "day_90": null
     },
     "benchmark_return_90d": null,
     "excess_return_90d": null,
-    "estimated_profit_30d": 296.02,
-    "estimated_profit_90d": 580.04,
+    "estimated_profit_30d": null,
+    "estimated_profit_90d": null,
     "pattern_tags": [
       "politiker",
       "Senaten",
@@ -54899,7 +54899,7 @@
       "day_1": null,
       "day_3": null,
       "day_7": null,
-      "day_30": 62.939998626708984,
+      "day_30": null,
       "day_90": null
     },
     "returns": {
@@ -55217,9 +55217,9 @@
     "prices": {
       "day_minus_7": null,
       "purchase": null,
-      "day_1": 42.380001068115234,
-      "day_3": 42.380001068115234,
-      "day_7": 42.380001068115234,
+      "day_1": null,
+      "day_3": null,
+      "day_7": null,
       "day_30": null,
       "day_90": null
     },
@@ -55478,7 +55478,7 @@
       "purchase": null,
       "day_1": null,
       "day_3": null,
-      "day_7": 42.380001068115234,
+      "day_7": null,
       "day_30": null,
       "day_90": null
     },
@@ -56892,7 +56892,7 @@
       "Offentligt rapporterat politikerköp"
     ],
     "prices": {
-      "day_minus_7": 39.310001373291016,
+      "day_minus_7": null,
       "purchase": null,
       "day_1": null,
       "day_3": null,
