@@ -9,10 +9,14 @@
       "Hälsa"
     ],
     "trade_ids": [
+      "aa9a1b57781340aaa3",
       "fa36e252d91dd8e682",
       "5d015e2e73036d5f2f",
       "bed0d813f1b48c068b",
+      "d542b681800e49dce8",
+      "0258acdbcaf4391731",
       "a18c6b13d1309cb264",
+      "98dc3caaef61adbd9f",
       "b4a79c377385d77a4a",
       "350d0011c9ca2a66a6",
       "5c78ab35c602364093",
@@ -24,7 +28,6 @@
       "0eb01edfc59e083267",
       "c7d38f8809d8035823",
       "b6ba43891e016d3dfb",
-      "affcd024e73ba481cc",
       "69059f23badc821fc8",
       "a5c292fbb09cecc509",
       "a543539ab21c1292e9",
@@ -42,7 +45,6 @@
       "0b9b5c03fa8d711d07",
       "2a905bbfddc01e704b",
       "b525b6bc5c69a48f86",
-      "725a5eb978a146eba0",
       "bb01f1e47ec2a12255",
       "5046c1d57c57a2e4c0",
       "8fe82e7fa403a8347f",
@@ -88,9 +90,7 @@
       "25279c513c60842467",
       "b00c8fd4f51113c3b8",
       "9174856f24926e77ee",
-      "00c66757f1d66245e4",
       "bd8d18fc732243be95",
-      "ea34a20c198195a87a",
       "674d14b4e19c9260b5",
       "7f7595f02d06ad5bc8",
       "77fdf64aaab210f616",
@@ -134,7 +134,7 @@
   {
     "id": "category-sverige-teknik",
     "type": "Sektorkluster",
-    "title": "57 insiderköp inom Teknik · Sverige",
+    "title": "58 insiderköp inom Teknik · Sverige",
     "description": "Flera rapporterade köp i samma marknad och breda kategori. Verifiera branschklassning, tidssamband och bolagsspecifika orsaker.",
     "categories": [
       "Sverige",
@@ -144,6 +144,7 @@
       "bd06aceb69f0a77e9e",
       "885af9d7faa273a9bb",
       "5fdba1f7d008b396b8",
+      "113662676049c4488e",
       "bf4b70aaaff8b03a99",
       "7f108ea892e1a6f12e",
       "d5d5440a1e45c07ff2",
@@ -199,13 +200,13 @@
       "b924ce5702d9fe90b9",
       "0718acba193bfff358"
     ],
-    "trade_count": 57,
+    "trade_count": 58,
     "median_return_90d": null
   },
   {
     "id": "category-sverige-övrigt",
     "type": "Sektorkluster",
-    "title": "137 insiderköp inom Övrigt · Sverige",
+    "title": "136 insiderköp inom Övrigt · Sverige",
     "description": "Flera rapporterade köp i samma marknad och breda kategori. Verifiera branschklassning, tidssamband och bolagsspecifika orsaker.",
     "categories": [
       "Sverige",
@@ -325,7 +326,6 @@
       "4bf8db13ccbf8f0303",
       "57fea85d42bb152c04",
       "df38e4df1d8f873560",
-      "48dd2b10d1f3ec554d",
       "2e83f8ebcb99291e7e",
       "7a1437537d881c7d5e",
       "c3ecbe4febe77fb4bd",
@@ -350,7 +350,7 @@
       "4436923421bfc2927e",
       "6f6e0efb9703fbe1d5"
     ],
-    "trade_count": 137,
+    "trade_count": 136,
     "median_return_90d": null
   },
   {
@@ -691,7 +691,7 @@
       "6aa4ebbac47f25ff60"
     ],
     "trade_count": 39,
-    "median_return_90d": 6.77
+    "median_return_90d": 4.475
   },
   {
     "id": "category-usa-finans",
@@ -727,7 +727,7 @@
       "4ac7548e632e65ec2d"
     ],
     "trade_count": 22,
-    "median_return_90d": 7.25
+    "median_return_90d": null
   },
   {
     "id": "category-usa-konsument",
@@ -810,7 +810,7 @@
       "a1df676d93eac603e0"
     ],
     "trade_count": 31,
-    "median_return_90d": 8.14
+    "median_return_90d": null
   },
   {
     "id": "category-usa-transport",
@@ -832,7 +832,7 @@
       "d26992b3f2a55d35d5"
     ],
     "trade_count": 8,
-    "median_return_90d": -2.2649999999999997
+    "median_return_90d": null
   },
   {
     "id": "category-usa-industri",
@@ -860,7 +860,7 @@
       "1283f539be929d3b34"
     ],
     "trade_count": 14,
-    "median_return_90d": 33.9
+    "median_return_90d": null
   },
   {
     "id": "category-usa-energi",
