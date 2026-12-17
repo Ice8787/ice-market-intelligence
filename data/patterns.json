@@ -9,6 +9,7 @@
       "Hälsa"
     ],
     "trade_ids": [
+      "1aa22e812eca478a5d",
       "aa9a1b57781340aaa3",
       "fa36e252d91dd8e682",
       "5d015e2e73036d5f2f",
@@ -22,7 +23,6 @@
       "5c78ab35c602364093",
       "956ad605bcd0ce2282",
       "894cf49a2f039577dc",
-      "3ff5134a176620460c",
       "6f70341a7e0f479023",
       "f9f9cbbd0c2ad5d1f8",
       "0eb01edfc59e083267",
@@ -134,13 +134,14 @@
   {
     "id": "category-sverige-teknik",
     "type": "Sektorkluster",
-    "title": "58 insiderköp inom Teknik · Sverige",
+    "title": "59 insiderköp inom Teknik · Sverige",
     "description": "Flera rapporterade köp i samma marknad och breda kategori. Verifiera branschklassning, tidssamband och bolagsspecifika orsaker.",
     "categories": [
       "Sverige",
       "Teknik"
     ],
     "trade_ids": [
+      "d3c429459744ba5e83",
       "bd06aceb69f0a77e9e",
       "885af9d7faa273a9bb",
       "5fdba1f7d008b396b8",
@@ -200,7 +201,7 @@
       "b924ce5702d9fe90b9",
       "0718acba193bfff358"
     ],
-    "trade_count": 58,
+    "trade_count": 59,
     "median_return_90d": null
   },
   {
