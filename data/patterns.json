@@ -279,6 +279,7 @@
       "Övrigt"
     ],
     "trade_ids": [
+      "459c705cb507193805",
       "0ade214b732c66bc09",
       "107fb0d861c15e9bca",
       "87265a50765fd230cd",
@@ -349,7 +350,6 @@
       "e9bbe72a6c0319ce09",
       "c8206cbabaf3d4e027",
       "bdeac6da0f397267ce",
-      "a9540e6870ac6017d0",
       "f1f68f0ae600c8236f",
       "7dd34efd0b48e2d27b",
       "b3c5d50743711d874c",
@@ -490,7 +490,7 @@
   {
     "id": "category-sverige-finans",
     "type": "Sektorkluster",
-    "title": "82 insiderköp inom Finans · Sverige",
+    "title": "80 insiderköp inom Finans · Sverige",
     "description": "Flera rapporterade köp i samma marknad och breda kategori. Verifiera branschklassning, tidssamband och bolagsspecifika orsaker.",
     "categories": [
       "Sverige",
@@ -545,7 +545,6 @@
       "507923ea9f12540f70",
       "49a5e0163745441408",
       "d4043b2fadc4f21396",
-      "8a8ff6a8174f07c7db",
       "5d88c2d5158f0739a9",
       "a101a23205878effe3",
       "479d4844b048799048",
@@ -564,7 +563,6 @@
       "02b353cb2c8ab3ab56",
       "97fc17688047ee52b1",
       "947d65e090010cce0c",
-      "1fef621c08662cc98d",
       "03684364282c9f485e",
       "d50d57eab1a637a845",
       "9d984b4364b56f5679",
@@ -580,7 +578,7 @@
       "1bb00165c827e64db7",
       "77b4812dbd3d61281b"
     ],
-    "trade_count": 82,
+    "trade_count": 80,
     "median_return_90d": null
   },
   {
@@ -692,7 +690,7 @@
       "6aa4ebbac47f25ff60"
     ],
     "trade_count": 39,
-    "median_return_90d": 6.77
+    "median_return_90d": 4.475
   },
   {
     "id": "category-usa-finans",
@@ -728,7 +726,7 @@
       "4ac7548e632e65ec2d"
     ],
     "trade_count": 22,
-    "median_return_90d": 7.25
+    "median_return_90d": null
   },
   {
     "id": "category-usa-konsument",
@@ -811,7 +809,7 @@
       "a1df676d93eac603e0"
     ],
     "trade_count": 31,
-    "median_return_90d": 8.14
+    "median_return_90d": null
   },
   {
     "id": "category-usa-transport",
@@ -833,7 +831,7 @@
       "d26992b3f2a55d35d5"
     ],
     "trade_count": 8,
-    "median_return_90d": -2.2649999999999997
+    "median_return_90d": null
   },
   {
     "id": "category-usa-industri",
@@ -861,7 +859,7 @@
       "1283f539be929d3b34"
     ],
     "trade_count": 14,
-    "median_return_90d": 33.9
+    "median_return_90d": null
   },
   {
     "id": "category-usa-energi",
