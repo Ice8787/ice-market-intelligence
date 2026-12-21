@@ -1,25 +1,126 @@
 [
   {
     "rank": 1,
-    "ticker": "CSCO",
-    "as_of": "2026-12-18",
-    "watch_score": 68,
+    "ticker": "XAR",
+    "as_of": "2026-12-21",
+    "watch_score": 61,
     "label": "Måttlig bevakningssignal",
-    "current_price": 130.97000122070312,
-    "momentum20": 38.3,
-    "momentum60": 22.44,
-    "volume_ratio": 3.08,
-    "rsi14": 87.8,
-    "trend_score": 70,
+    "current_price": 240.1300048828125,
+    "momentum20": 16.81,
+    "momentum60": 0.28,
+    "volume_ratio": 0.57,
+    "rsi14": 60.8,
+    "trend_score": 75,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
       "20-dagars trend över 50-dagars trend",
       "Positivt 20-dagars momentum",
-      "Ovanligt hög dagsvolym",
+      "RSI visar styrka utan extrem överköpt nivå"
+    ],
+    "risk_flags": [
+      "Volymen bekräftar inte rörelsen"
+    ],
+    "supporting_buys": [
+      {
+        "person_name": "Thomas R Carper",
+        "person_type": "political",
+        "date": "2020-11-20",
+        "value": 8000.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/35aec3a8-60a7-4f06-bae3-3b202949e5e5/"
+      }
+    ],
+    "supporting_buy_count": 1,
+    "historical_median_30d": null,
+    "historical_median_90d": null,
+    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
+  },
+  {
+    "rank": 2,
+    "ticker": "SI",
+    "as_of": "2026-12-21",
+    "watch_score": 61,
+    "label": "Måttlig bevakningssignal",
+    "current_price": 23.799999237060547,
+    "momentum20": 18.11,
+    "momentum60": 40.08,
+    "volume_ratio": 0.21,
+    "rsi14": 61.7,
+    "trend_score": 75,
+    "reasons": [
+      "Kurs över 20-dagars medelvärde",
+      "20-dagars trend över 50-dagars trend",
+      "Positivt 20-dagars momentum",
+      "RSI visar styrka utan extrem överköpt nivå"
+    ],
+    "risk_flags": [
+      "Volymen bekräftar inte rörelsen"
+    ],
+    "supporting_buys": [
+      {
+        "person_name": "Thomas R Carper",
+        "person_type": "political",
+        "date": "2020-11-20",
+        "value": 8000.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/35aec3a8-60a7-4f06-bae3-3b202949e5e5/"
+      }
+    ],
+    "supporting_buy_count": 1,
+    "historical_median_30d": null,
+    "historical_median_90d": null,
+    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
+  },
+  {
+    "rank": 3,
+    "ticker": "BYND",
+    "as_of": "2026-12-21",
+    "watch_score": 54,
+    "label": "Måttlig bevakningssignal",
+    "current_price": 7.739999771118164,
+    "momentum20": 103.68,
+    "momentum60": -7.31,
+    "volume_ratio": 0.7,
+    "rsi14": 58.4,
+    "trend_score": 75,
+    "reasons": [
+      "Kurs över 20-dagars medelvärde",
+      "20-dagars trend över 50-dagars trend",
+      "Positivt 20-dagars momentum",
+      "RSI visar styrka utan extrem överköpt nivå"
+    ],
+    "risk_flags": [
+      "Volymen bekräftar inte rörelsen",
+      "Mycket snabb uppgång – förhöjd volatilitet",
+      "Ingen matchande offentlig köpsignal i datasetet"
+    ],
+    "supporting_buys": [],
+    "supporting_buy_count": 0,
+    "historical_median_30d": null,
+    "historical_median_90d": null,
+    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
+  },
+  {
+    "rank": 4,
+    "ticker": "CSCO",
+    "as_of": "2026-12-21",
+    "watch_score": 54,
+    "label": "Måttlig bevakningssignal",
+    "current_price": 131.02999877929688,
+    "momentum20": 44.56,
+    "momentum60": 22.8,
+    "volume_ratio": 0.32,
+    "rsi14": 86.7,
+    "trend_score": 50,
+    "reasons": [
+      "Kurs över 20-dagars medelvärde",
+      "20-dagars trend över 50-dagars trend",
+      "Positivt 20-dagars momentum",
       "Mycket hög RSI – rekylrisk"
     ],
     "risk_flags": [
       "Hög RSI – rekylrisk",
+      "Volymen bekräftar inte rörelsen",
       "Mycket snabb uppgång – förhöjd volatilitet"
     ],
     "supporting_buys": [
@@ -70,126 +171,25 @@
     "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
   },
   {
-    "rank": 2,
-    "ticker": "XAR",
-    "as_of": "2026-12-18",
-    "watch_score": 61,
-    "label": "Måttlig bevakningssignal",
-    "current_price": 235.72000122070312,
-    "momentum20": 9.54,
-    "momentum60": -1.56,
-    "volume_ratio": 1.26,
-    "rsi14": 60.3,
-    "trend_score": 75,
-    "reasons": [
-      "Kurs över 20-dagars medelvärde",
-      "20-dagars trend över 50-dagars trend",
-      "Positivt 20-dagars momentum",
-      "RSI visar styrka utan extrem överköpt nivå"
-    ],
-    "risk_flags": [],
-    "supporting_buys": [
-      {
-        "person_name": "Thomas R Carper",
-        "person_type": "political",
-        "date": "2020-11-20",
-        "value": 8000.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/35aec3a8-60a7-4f06-bae3-3b202949e5e5/"
-      }
-    ],
-    "supporting_buy_count": 1,
-    "historical_median_30d": null,
-    "historical_median_90d": null,
-    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
-  },
-  {
-    "rank": 3,
-    "ticker": "SBIO",
-    "as_of": "2026-12-18",
-    "watch_score": 61,
-    "label": "Måttlig bevakningssignal",
-    "current_price": 59.38999938964844,
-    "momentum20": 13.06,
-    "momentum60": 1.43,
-    "volume_ratio": 1.06,
-    "rsi14": 51.2,
-    "trend_score": 75,
-    "reasons": [
-      "Kurs över 20-dagars medelvärde",
-      "20-dagars trend över 50-dagars trend",
-      "Positivt 20-dagars momentum",
-      "RSI visar styrka utan extrem överköpt nivå"
-    ],
-    "risk_flags": [],
-    "supporting_buys": [
-      {
-        "person_name": "Thomas R Carper",
-        "person_type": "political",
-        "date": "2020-11-20",
-        "value": 8000.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/35aec3a8-60a7-4f06-bae3-3b202949e5e5/"
-      }
-    ],
-    "supporting_buy_count": 1,
-    "historical_median_30d": null,
-    "historical_median_90d": null,
-    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
-  },
-  {
-    "rank": 4,
-    "ticker": "SI",
-    "as_of": "2026-12-18",
-    "watch_score": 61,
-    "label": "Måttlig bevakningssignal",
-    "current_price": 24.43000030517578,
-    "momentum20": 20.29,
-    "momentum60": 43.62,
-    "volume_ratio": 0.84,
-    "rsi14": 62.2,
-    "trend_score": 75,
-    "reasons": [
-      "Kurs över 20-dagars medelvärde",
-      "20-dagars trend över 50-dagars trend",
-      "Positivt 20-dagars momentum",
-      "RSI visar styrka utan extrem överköpt nivå"
-    ],
-    "risk_flags": [],
-    "supporting_buys": [
-      {
-        "person_name": "Thomas R Carper",
-        "person_type": "political",
-        "date": "2020-11-20",
-        "value": 8000.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/35aec3a8-60a7-4f06-bae3-3b202949e5e5/"
-      }
-    ],
-    "supporting_buy_count": 1,
-    "historical_median_30d": null,
-    "historical_median_90d": null,
-    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
-  },
-  {
     "rank": 5,
     "ticker": "OHI",
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "watch_score": 54,
     "label": "Måttlig bevakningssignal",
-    "current_price": 47.75,
-    "momentum20": 3.99,
-    "momentum60": 3.06,
-    "volume_ratio": 1.9,
-    "rsi14": 56.5,
+    "current_price": 48.119998931884766,
+    "momentum20": 5.69,
+    "momentum60": 3.98,
+    "volume_ratio": 0.15,
+    "rsi14": 64.8,
     "trend_score": 75,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
       "20-dagars trend över 50-dagars trend",
-      "Ovanligt hög dagsvolym",
+      "Positivt 20-dagars momentum",
       "RSI visar styrka utan extrem överköpt nivå"
     ],
     "risk_flags": [
+      "Volymen bekräftar inte rörelsen",
       "Ingen matchande offentlig köpsignal i datasetet"
     ],
     "supporting_buys": [],
