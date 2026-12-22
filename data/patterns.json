@@ -10,6 +10,7 @@
     ],
     "trade_ids": [
       "3a186c78e25e629511",
+      "27217b6720141cf9bf",
       "a363c6b062603e106f",
       "d2765259f8fa513b9d",
       "7c3c5c86d1d808ee2a",
@@ -127,8 +128,7 @@
       "cedb213a8dae055e7e",
       "b102fdd14d822830c4",
       "86f3d4863a46cb9a99",
-      "fd0aa2bffad2c71089",
-      "43b08354d57d355e14"
+      "fd0aa2bffad2c71089"
     ],
     "trade_count": 120,
     "median_return_90d": null
@@ -693,7 +693,7 @@
       "6aa4ebbac47f25ff60"
     ],
     "trade_count": 39,
-    "median_return_90d": 6.77
+    "median_return_90d": 4.475
   },
   {
     "id": "category-usa-finans",
@@ -729,7 +729,7 @@
       "4ac7548e632e65ec2d"
     ],
     "trade_count": 22,
-    "median_return_90d": 7.25
+    "median_return_90d": null
   },
   {
     "id": "category-usa-konsument",
@@ -812,7 +812,7 @@
       "a1df676d93eac603e0"
     ],
     "trade_count": 31,
-    "median_return_90d": 8.14
+    "median_return_90d": null
   },
   {
     "id": "category-usa-transport",
@@ -834,7 +834,7 @@
       "d26992b3f2a55d35d5"
     ],
     "trade_count": 8,
-    "median_return_90d": -2.2649999999999997
+    "median_return_90d": null
   },
   {
     "id": "category-usa-industri",
@@ -862,7 +862,7 @@
       "1283f539be929d3b34"
     ],
     "trade_count": 14,
-    "median_return_90d": 33.9
+    "median_return_90d": null
   },
   {
     "id": "category-usa-energi",
