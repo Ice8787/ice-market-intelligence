@@ -1107,12 +1107,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "db324c527768fe",
-    "name": "Torsten Jansson",
-    "person_type": "business_leader",
-    "primary_role": "Verkställande direktör (VD), Styrelseledamot",
+    "id": "1f4a57877f786e",
+    "name": "Johan Anders Bladh",
+    "person_type": "corporate_insider",
+    "primary_role": "Ekonomichef/finanschef/finansdirektör",
     "categories": [
-      "Övrigt"
+      "Industri"
     ],
     "history": {
       "tracked_buys": 2,
@@ -1123,12 +1123,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "1f4a57877f786e",
-    "name": "Johan Anders Bladh",
-    "person_type": "corporate_insider",
-    "primary_role": "Ekonomichef/finanschef/finansdirektör",
+    "id": "db324c527768fe",
+    "name": "Torsten Jansson",
+    "person_type": "business_leader",
+    "primary_role": "Verkställande direktör (VD), Styrelseledamot",
     "categories": [
-      "Industri"
+      "Övrigt"
     ],
     "history": {
       "tracked_buys": 2,
@@ -1187,12 +1187,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "568eb05361f470",
-    "name": "Magnus Trollius",
+    "id": "8440ae508f5574",
+    "name": "Zubizuri AB",
     "person_type": "corporate_insider",
     "primary_role": "Styrelseledamot",
     "categories": [
-      "Teknik"
+      "Industri"
     ],
     "history": {
       "tracked_buys": 2,
@@ -1203,12 +1203,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "8440ae508f5574",
-    "name": "Zubizuri AB",
+    "id": "568eb05361f470",
+    "name": "Magnus Trollius",
     "person_type": "corporate_insider",
     "primary_role": "Styrelseledamot",
     "categories": [
-      "Industri"
+      "Teknik"
     ],
     "history": {
       "tracked_buys": 2,
@@ -1574,12 +1574,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "8f0a58808b77d6",
-    "name": "Magnus Söderlind",
-    "person_type": "business_leader",
-    "primary_role": "Verkställande direktör (VD)",
+    "id": "e3c8a492f3c725",
+    "name": "Per Skånberg",
+    "person_type": "corporate_insider",
+    "primary_role": "Styrelseordförande",
     "categories": [
-      "Övrigt"
+      "Industri"
     ],
     "history": {
       "tracked_buys": 1,
@@ -1590,12 +1590,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "e3c8a492f3c725",
-    "name": "Per Skånberg",
-    "person_type": "corporate_insider",
-    "primary_role": "Styrelseordförande",
+    "id": "8f0a58808b77d6",
+    "name": "Magnus Söderlind",
+    "person_type": "business_leader",
+    "primary_role": "Verkställande direktör (VD)",
     "categories": [
-      "Industri"
+      "Övrigt"
     ],
     "history": {
       "tracked_buys": 1,
@@ -1734,12 +1734,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "704b7926d4db38",
-    "name": "Karin Mari Bohlin Rosenthal",
+    "id": "70fc910950306a",
+    "name": "Jonas Sandström Estmalm",
     "person_type": "corporate_insider",
-    "primary_role": "Ekonomichef/finanschef/finansdirektör",
+    "primary_role": "Annan ledande befattningshavare",
     "categories": [
-      "Teknik"
+      "Industri"
     ],
     "history": {
       "tracked_buys": 1,
@@ -1750,12 +1750,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "70fc910950306a",
-    "name": "Jonas Sandström Estmalm",
+    "id": "704b7926d4db38",
+    "name": "Karin Mari Bohlin Rosenthal",
     "person_type": "corporate_insider",
-    "primary_role": "Annan ledande befattningshavare",
+    "primary_role": "Ekonomichef/finanschef/finansdirektör",
     "categories": [
-      "Industri"
+      "Teknik"
     ],
     "history": {
       "tracked_buys": 1,
@@ -1814,12 +1814,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "3d991e6cf90cf7",
-    "name": "Gustaf Nils Philip Salford",
-    "person_type": "business_leader",
-    "primary_role": "Verkställande direktör (VD)",
+    "id": "099496ce036f52",
+    "name": "Mikael Ahlström",
+    "person_type": "corporate_insider",
+    "primary_role": "Styrelseordförande",
     "categories": [
-      "Övrigt"
+      "Industri"
     ],
     "history": {
       "tracked_buys": 1,
@@ -1830,12 +1830,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "099496ce036f52",
-    "name": "Mikael Ahlström",
-    "person_type": "corporate_insider",
-    "primary_role": "Styrelseordförande",
+    "id": "3d991e6cf90cf7",
+    "name": "Gustaf Nils Philip Salford",
+    "person_type": "business_leader",
+    "primary_role": "Verkställande direktör (VD)",
     "categories": [
-      "Industri"
+      "Övrigt"
     ],
     "history": {
       "tracked_buys": 1,
