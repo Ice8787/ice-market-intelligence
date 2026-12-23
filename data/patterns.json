@@ -281,7 +281,7 @@
   {
     "id": "category-sverige-övrigt",
     "type": "Sektorkluster",
-    "title": "135 insiderköp inom Övrigt · Sverige",
+    "title": "134 insiderköp inom Övrigt · Sverige",
     "description": "Flera rapporterade köp i samma marknad och breda kategori. Verifiera branschklassning, tidssamband och bolagsspecifika orsaker.",
     "categories": [
       "Sverige",
@@ -302,7 +302,6 @@
       "f08583e45f8fbb3bfa",
       "bfc88f7301f9ae13d2",
       "3319ab3243f15d5783",
-      "f8a25fb77e469322cc",
       "4f330a2a37456aed16",
       "5c759e166e9a26eb61",
       "4cda9bdc448dbf4780",
@@ -424,7 +423,7 @@
       "4436923421bfc2927e",
       "6f6e0efb9703fbe1d5"
     ],
-    "trade_count": 135,
+    "trade_count": 134,
     "median_return_90d": null
   },
   {
