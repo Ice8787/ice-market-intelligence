@@ -2166,12 +2166,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "8414bb4a95074a",
-    "name": "Mikael Sorensen",
-    "person_type": "corporate_insider",
-    "primary_role": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
+    "id": "b460e83b8dcd9c",
+    "name": "Eva Lindskog",
+    "person_type": "business_leader",
+    "primary_role": "Verkställande direktör (VD)",
     "categories": [
-      "Teknik"
+      "Hälsa"
     ],
     "history": {
       "tracked_buys": 1,
@@ -2182,12 +2182,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "b460e83b8dcd9c",
-    "name": "Eva Lindskog",
-    "person_type": "business_leader",
-    "primary_role": "Verkställande direktör (VD)",
+    "id": "8414bb4a95074a",
+    "name": "Mikael Sorensen",
+    "person_type": "corporate_insider",
+    "primary_role": "Annan medlem i bolagets administrations-, lednings- eller kontrollorgan",
     "categories": [
-      "Hälsa"
+      "Teknik"
     ],
     "history": {
       "tracked_buys": 1,
@@ -2214,12 +2214,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "dc279646eb4ff9",
-    "name": "Peter Lidström",
-    "person_type": "corporate_insider",
-    "primary_role": "Ekonomichef/finanschef/finansdirektör",
+    "id": "ad3652711e6ea1",
+    "name": "Theis Kipling",
+    "person_type": "business_leader",
+    "primary_role": "Verkställande direktör (VD)",
     "categories": [
-      "Teknik"
+      "Hälsa"
     ],
     "history": {
       "tracked_buys": 1,
@@ -2230,12 +2230,12 @@
     "history_note": "Beräknad från verifierade öppna marknadsköp som finns i den lokala datamängden."
   },
   {
-    "id": "ad3652711e6ea1",
-    "name": "Theis Kipling",
-    "person_type": "business_leader",
-    "primary_role": "Verkställande direktör (VD)",
+    "id": "dc279646eb4ff9",
+    "name": "Peter Lidström",
+    "person_type": "corporate_insider",
+    "primary_role": "Ekonomichef/finanschef/finansdirektör",
     "categories": [
-      "Hälsa"
+      "Teknik"
     ],
     "history": {
       "tracked_buys": 1,
