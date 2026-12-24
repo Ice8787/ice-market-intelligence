@@ -2,14 +2,48 @@
   {
     "rank": 1,
     "ticker": "XAR",
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-22",
     "watch_score": 61,
     "label": "Måttlig bevakningssignal",
-    "current_price": 240.0800018310547,
-    "momentum20": 11.94,
-    "momentum60": 2.52,
-    "volume_ratio": 0.5,
-    "rsi14": 58.7,
+    "current_price": 238.0,
+    "momentum20": 10.97,
+    "momentum60": 1.63,
+    "volume_ratio": 1.06,
+    "rsi14": 56.7,
+    "trend_score": 75,
+    "reasons": [
+      "Kurs över 20-dagars medelvärde",
+      "20-dagars trend över 50-dagars trend",
+      "Positivt 20-dagars momentum",
+      "RSI visar styrka utan extrem överköpt nivå"
+    ],
+    "risk_flags": [],
+    "supporting_buys": [
+      {
+        "person_name": "Thomas R Carper",
+        "person_type": "political",
+        "date": "2020-11-20",
+        "value": 8000.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/35aec3a8-60a7-4f06-bae3-3b202949e5e5/"
+      }
+    ],
+    "supporting_buy_count": 1,
+    "historical_median_30d": null,
+    "historical_median_90d": null,
+    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
+  },
+  {
+    "rank": 2,
+    "ticker": "SI",
+    "as_of": "2026-12-22",
+    "watch_score": 61,
+    "label": "Måttlig bevakningssignal",
+    "current_price": 24.0,
+    "momentum20": 18.58,
+    "momentum60": 33.7,
+    "volume_ratio": 0.64,
+    "rsi14": 50.8,
     "trend_score": 75,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
@@ -36,16 +70,43 @@
     "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
   },
   {
-    "rank": 2,
-    "ticker": "CSCO",
-    "as_of": "2026-12-23",
+    "rank": 3,
+    "ticker": "OHI",
+    "as_of": "2026-12-22",
     "watch_score": 54,
     "label": "Måttlig bevakningssignal",
-    "current_price": 131.08999633789062,
-    "momentum20": 35.42,
-    "momentum60": 22.81,
-    "volume_ratio": 1.29,
-    "rsi14": 86.5,
+    "current_price": 48.56999969482422,
+    "momentum20": 5.93,
+    "momentum60": 4.05,
+    "volume_ratio": 1.02,
+    "rsi14": 63.7,
+    "trend_score": 75,
+    "reasons": [
+      "Kurs över 20-dagars medelvärde",
+      "20-dagars trend över 50-dagars trend",
+      "Positivt 20-dagars momentum",
+      "RSI visar styrka utan extrem överköpt nivå"
+    ],
+    "risk_flags": [
+      "Ingen matchande offentlig köpsignal i datasetet"
+    ],
+    "supporting_buys": [],
+    "supporting_buy_count": 0,
+    "historical_median_30d": null,
+    "historical_median_90d": null,
+    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
+  },
+  {
+    "rank": 4,
+    "ticker": "CSCO",
+    "as_of": "2026-12-22",
+    "watch_score": 54,
+    "label": "Måttlig bevakningssignal",
+    "current_price": 130.6199951171875,
+    "momentum20": 34.94,
+    "momentum60": 22.37,
+    "volume_ratio": 0.9,
+    "rsi14": 85.5,
     "trend_score": 50,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
@@ -105,44 +166,16 @@
     "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
   },
   {
-    "rank": 3,
-    "ticker": "OHI",
-    "as_of": "2026-12-23",
-    "watch_score": 54,
-    "label": "Måttlig bevakningssignal",
-    "current_price": 48.900001525878906,
-    "momentum20": 6.65,
-    "momentum60": 4.76,
-    "volume_ratio": 0.61,
-    "rsi14": 65.5,
-    "trend_score": 75,
-    "reasons": [
-      "Kurs över 20-dagars medelvärde",
-      "20-dagars trend över 50-dagars trend",
-      "Positivt 20-dagars momentum",
-      "RSI visar styrka utan extrem överköpt nivå"
-    ],
-    "risk_flags": [
-      "Volymen bekräftar inte rörelsen",
-      "Ingen matchande offentlig köpsignal i datasetet"
-    ],
-    "supporting_buys": [],
-    "supporting_buy_count": 0,
-    "historical_median_30d": null,
-    "historical_median_90d": null,
-    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
-  },
-  {
-    "rank": 4,
+    "rank": 5,
     "ticker": "F",
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-22",
     "watch_score": 54,
     "label": "Måttlig bevakningssignal",
-    "current_price": 12.59000015258789,
-    "momentum20": 8.07,
-    "momentum60": 1.7,
-    "volume_ratio": 0.57,
-    "rsi14": 66.4,
+    "current_price": 12.520000457763672,
+    "momentum20": 7.47,
+    "momentum60": 1.13,
+    "volume_ratio": 0.71,
+    "rsi14": 65.7,
     "trend_score": 55,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
@@ -187,41 +220,6 @@
       }
     ],
     "supporting_buy_count": 4,
-    "historical_median_30d": null,
-    "historical_median_90d": null,
-    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
-  },
-  {
-    "rank": 5,
-    "ticker": "ICE",
-    "as_of": "2026-12-23",
-    "watch_score": 51,
-    "label": "Måttlig bevakningssignal",
-    "current_price": 180.25999450683594,
-    "momentum20": 4.69,
-    "momentum60": 17.89,
-    "volume_ratio": 0.72,
-    "rsi14": 50.7,
-    "trend_score": 55,
-    "reasons": [
-      "Kurs över 20-dagars medelvärde",
-      "20-dagars trend över 50-dagars trend",
-      "RSI visar styrka utan extrem överköpt nivå"
-    ],
-    "risk_flags": [
-      "Volymen bekräftar inte rörelsen"
-    ],
-    "supporting_buys": [
-      {
-        "person_name": "Kelly Loeffler",
-        "person_type": "political",
-        "date": "2020-05-20",
-        "value": 3000000.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/c4c59219-79bf-4035-8f99-7b6a0aa03f05/"
-      }
-    ],
-    "supporting_buy_count": 1,
     "historical_median_30d": null,
     "historical_median_90d": null,
     "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
