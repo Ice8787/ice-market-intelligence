@@ -2,14 +2,14 @@
   {
     "rank": 1,
     "ticker": "XAR",
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "watch_score": 61,
     "label": "Måttlig bevakningssignal",
-    "current_price": 240.0800018310547,
-    "momentum20": 13.92,
-    "momentum60": 2.97,
-    "volume_ratio": 0.51,
-    "rsi14": 54.2,
+    "current_price": 241.07000732421875,
+    "momentum20": 12.69,
+    "momentum60": 4.25,
+    "volume_ratio": 0.46,
+    "rsi14": 58.9,
     "trend_score": 75,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
@@ -38,14 +38,14 @@
   {
     "rank": 2,
     "ticker": "CSCO",
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "watch_score": 54,
     "label": "Måttlig bevakningssignal",
-    "current_price": 131.08999633789062,
-    "momentum20": 39.47,
-    "momentum60": 22.58,
-    "volume_ratio": 1.41,
-    "rsi14": 82.5,
+    "current_price": 133.22999572753906,
+    "momentum20": 41.43,
+    "momentum60": 23.79,
+    "volume_ratio": 0.29,
+    "rsi14": 83.3,
     "trend_score": 50,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
@@ -55,6 +55,7 @@
     ],
     "risk_flags": [
       "Hög RSI – rekylrisk",
+      "Volymen bekräftar inte rörelsen",
       "Mycket snabb uppgång – förhöjd volatilitet"
     ],
     "supporting_buys": [
@@ -106,74 +107,15 @@
   },
   {
     "rank": 3,
-    "ticker": "F",
-    "as_of": "2026-12-23",
-    "watch_score": 54,
-    "label": "Måttlig bevakningssignal",
-    "current_price": 12.59000015258789,
-    "momentum20": 5.36,
-    "momentum60": 2.36,
-    "volume_ratio": 0.58,
-    "rsi14": 69.4,
-    "trend_score": 55,
-    "reasons": [
-      "Kurs över 20-dagars medelvärde",
-      "Positivt 20-dagars momentum",
-      "RSI visar styrka utan extrem överköpt nivå"
-    ],
-    "risk_flags": [
-      "Volymen bekräftar inte rörelsen"
-    ],
-    "supporting_buys": [
-      {
-        "person_name": "Ron L Wyden",
-        "person_type": "political",
-        "date": "2020-08-11",
-        "value": 32500.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/33782dc2-cf18-4f2f-82c3-64d6e9572596/"
-      },
-      {
-        "person_name": "Ron L Wyden",
-        "person_type": "political",
-        "date": "2020-07-13",
-        "value": 8000.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/e29a0a93-7153-42f3-97c5-e9f68fe47820/"
-      },
-      {
-        "person_name": "Ron L Wyden",
-        "person_type": "political",
-        "date": "2020-04-17",
-        "value": 32500.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/d411d8c3-b780-4e4e-8490-aa790811fa5f/"
-      },
-      {
-        "person_name": "John Hoeven",
-        "person_type": "political",
-        "date": "2014-04-28",
-        "value": 75000.5,
-        "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/da7d4e7e-8858-4dc1-ba7e-800c7ce82e7f/"
-      }
-    ],
-    "supporting_buy_count": 4,
-    "historical_median_30d": null,
-    "historical_median_90d": null,
-    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
-  },
-  {
-    "rank": 4,
     "ticker": "ICE",
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "watch_score": 51,
     "label": "Måttlig bevakningssignal",
-    "current_price": 180.25999450683594,
-    "momentum20": 3.07,
-    "momentum60": 18.44,
-    "volume_ratio": 0.73,
-    "rsi14": 57.2,
+    "current_price": 181.8800048828125,
+    "momentum20": 2.29,
+    "momentum60": 19.63,
+    "volume_ratio": 0.38,
+    "rsi14": 60.2,
     "trend_score": 55,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
@@ -199,36 +141,120 @@
     "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
   },
   {
-    "rank": 5,
-    "ticker": "NFLX",
-    "as_of": "2026-12-23",
+    "rank": 4,
+    "ticker": "BAC",
+    "as_of": "2026-12-24",
     "watch_score": 48,
     "label": "Svag bevakningssignal",
-    "current_price": 64.75,
-    "momentum20": 9.99,
-    "momentum60": -7.89,
-    "volume_ratio": 0.84,
-    "rsi14": 66.3,
+    "current_price": 47.45000076293945,
+    "momentum20": -2.25,
+    "momentum60": -12.82,
+    "volume_ratio": 0.3,
+    "rsi14": 54.9,
+    "trend_score": 35,
+    "reasons": [
+      "Kurs över 20-dagars medelvärde",
+      "RSI visar styrka utan extrem överköpt nivå"
+    ],
+    "risk_flags": [
+      "Volymen bekräftar inte rörelsen"
+    ],
+    "supporting_buys": [
+      {
+        "person_name": "Jerry Moran,",
+        "person_type": "political",
+        "date": "2020-08-21",
+        "value": 8000.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/5809a671-cb5c-46c3-a6ec-35481814e274/"
+      },
+      {
+        "person_name": "David A Perdue , Jr",
+        "person_type": "political",
+        "date": "2020-03-23",
+        "value": 8000.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/0b6c2641-eca3-4bdf-9c14-9208c0239a1b/"
+      },
+      {
+        "person_name": "David A Perdue , Jr",
+        "person_type": "political",
+        "date": "2020-03-18",
+        "value": 8000.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/0b6c2641-eca3-4bdf-9c14-9208c0239a1b/"
+      },
+      {
+        "person_name": "Sheldon Whitehouse",
+        "person_type": "political",
+        "date": "2015-05-27",
+        "value": 32500.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/d16a03dd-c7ee-4bf8-b760-bccb5d5677c2/"
+      },
+      {
+        "person_name": "Pat Roberts",
+        "person_type": "political",
+        "date": "2014-03-14",
+        "value": 32500.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/f7835d2e-ed40-4319-bfd7-0f8660e43c35/"
+      }
+    ],
+    "supporting_buy_count": 6,
+    "historical_median_30d": null,
+    "historical_median_90d": null,
+    "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
+  },
+  {
+    "rank": 5,
+    "ticker": "SRVR",
+    "as_of": "2026-12-24",
+    "watch_score": 47,
+    "label": "Svag bevakningssignal",
+    "current_price": 28.739999771118164,
+    "momentum20": 9.78,
+    "momentum60": 1.45,
+    "volume_ratio": 0.52,
+    "rsi14": 68.2,
     "trend_score": 55,
     "reasons": [
       "Kurs över 20-dagars medelvärde",
       "Positivt 20-dagars momentum",
       "RSI visar styrka utan extrem överköpt nivå"
     ],
-    "risk_flags": [],
+    "risk_flags": [
+      "Volymen bekräftar inte rörelsen"
+    ],
     "supporting_buys": [
       {
-        "person_name": "Pat Roberts",
+        "person_name": "Thomas R Carper",
         "person_type": "political",
-        "date": "2020-09-04",
-        "value": 75000.5,
+        "date": "2020-11-20",
+        "value": 8000.5,
         "currency": "USD",
-        "source_url": "https://efdsearch.senate.gov/search/view/ptr/6f691f61-e375-42ab-af01-72da4328447c/"
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/35aec3a8-60a7-4f06-bae3-3b202949e5e5/"
+      },
+      {
+        "person_name": "Thomas R Carper",
+        "person_type": "political",
+        "date": "2020-07-09",
+        "value": 8000.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/5345c140-beaa-43fa-af51-d269c1ef9eff/"
+      },
+      {
+        "person_name": "Thomas R Carper",
+        "person_type": "political",
+        "date": "2020-04-02",
+        "value": 8000.5,
+        "currency": "USD",
+        "source_url": "https://efdsearch.senate.gov/search/view/ptr/a1c431fc-093e-4ace-8f0a-4f2ae481556d/"
       }
     ],
-    "supporting_buy_count": 1,
-    "historical_median_30d": null,
-    "historical_median_90d": null,
+    "supporting_buy_count": 3,
+    "historical_median_30d": -0.14,
+    "historical_median_90d": 2.18,
     "notice": "Bevakningskandidat baserad på historisk pris/volym och offentliga rapporter. Inte personlig rådgivning eller garanti för uppgång."
   }
 ]
