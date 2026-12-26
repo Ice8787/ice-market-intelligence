@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-26T01:22:43.127866Z",
+  "generated_at": "2026-12-26T07:08:10.852279Z",
   "source": "SEC EDGAR Form 4 + Finansinspektionen + congressional disclosure mirrors + Federal Register + Stooq/Yahoo EOD",
   "is_demo": false,
   "record_count": 1145,
-  "people_count": 222,
+  "people_count": 221,
   "political_trade_count": 411,
   "policy_event_count": 122,
   "trend_count": 22,
