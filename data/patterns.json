@@ -2,7 +2,7 @@
   {
     "id": "category-sverige-hälsa",
     "type": "Sektorkluster",
-    "title": "115 insiderköp inom Hälsa · Sverige",
+    "title": "114 insiderköp inom Hälsa · Sverige",
     "description": "Flera rapporterade köp i samma marknad och breda kategori. Verifiera branschklassning, tidssamband och bolagsspecifika orsaker.",
     "categories": [
       "Sverige",
@@ -65,7 +65,6 @@
       "fb4266cd499887907c",
       "fbaa90a880040bc4e7",
       "ec422946ed3bf9fffd",
-      "bfc475aa1d4ff2dbf1",
       "5ae10e26b046c63a44",
       "b8a59ecd42f1deda9e",
       "f5f6c1e41bce66c41f",
@@ -125,7 +124,7 @@
       "b102fdd14d822830c4",
       "fd0aa2bffad2c71089"
     ],
-    "trade_count": 115,
+    "trade_count": 114,
     "median_return_90d": null
   },
   {
@@ -209,6 +208,7 @@
       "Övrigt"
     ],
     "trade_ids": [
+      "0843ed35ad43fa5303",
       "e325006943f7b387a9",
       "cb2d64f65d2789ba31",
       "459c705cb507193805",
@@ -326,7 +326,6 @@
       "c3ecbe4febe77fb4bd",
       "28cd549960a902d7ca",
       "5d45d6b8cf9a40a41c",
-      "7e7a2374eee3ecf13d",
       "aba0f1eb56c67e16d7",
       "b8f90e1546eb7afc45",
       "8ab7619d54cee556e8",
