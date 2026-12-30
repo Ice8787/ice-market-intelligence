@@ -75,6 +75,9 @@
       "Hälsa"
     ],
     "trade_ids": [
+      "bdd32c4bbf7809fe98",
+      "bbb4ae9ae27324bdfc",
+      "84796412a6b1371d00",
       "a5ddbf90afce82f9ba",
       "c806e941984e7d1109",
       "e95d1e59e9cd4c0b17",
@@ -111,7 +114,6 @@
       "c7d38f8809d8035823",
       "b6ba43891e016d3dfb",
       "4c12f28817ade7ceb9",
-      "5576494f50a841eeb7",
       "a5c292fbb09cecc509",
       "a543539ab21c1292e9",
       "bb0f9d143912c2fac7",
@@ -121,7 +123,6 @@
       "80b191e07a13d2c2f1",
       "a62429b1cfe40b9f16",
       "27df6922bf3cc1a76a",
-      "185dc4f892e2e59fb5",
       "0b9b5c03fa8d711d07",
       "bb01f1e47ec2a12255",
       "5046c1d57c57a2e4c0",
@@ -130,7 +131,6 @@
       "488ecc4ec7c0ee1223",
       "fb4266cd499887907c",
       "fbaa90a880040bc4e7",
-      "ec422946ed3bf9fffd",
       "5ae10e26b046c63a44",
       "b8a59ecd42f1deda9e",
       "f5f6c1e41bce66c41f",
@@ -196,13 +196,14 @@
   {
     "id": "category-sverige-industri",
     "type": "Sektorkluster",
-    "title": "57 insiderköp inom Industri · Sverige",
+    "title": "58 insiderköp inom Industri · Sverige",
     "description": "Flera rapporterade köp i samma marknad och breda kategori. Verifiera branschklassning, tidssamband och bolagsspecifika orsaker.",
     "categories": [
       "Sverige",
       "Industri"
     ],
     "trade_ids": [
+      "3ba8086831bb891d89",
       "f327362656dc528168",
       "bb7bbc759690c500d4",
       "391f33fe8b7a96cd7d",
@@ -261,7 +262,7 @@
       "f61cfa01020598b270",
       "5f043530bc9ad5acff"
     ],
-    "trade_count": 57,
+    "trade_count": 58,
     "median_return_90d": null
   },
   {
