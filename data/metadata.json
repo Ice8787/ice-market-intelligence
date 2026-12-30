@@ -1,16 +1,17 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-30T08:48:28.270997Z",
+  "generated_at": "2026-12-30T16:44:34.306864Z",
   "source": "SEC EDGAR Form 4 + Finansinspektionen + congressional disclosure mirrors + Federal Register + Stooq/Yahoo EOD",
   "is_demo": false,
-  "record_count": 1145,
+  "record_count": 1146,
   "people_count": 222,
   "political_trade_count": 411,
-  "policy_event_count": 130,
+  "policy_event_count": 119,
   "trend_count": 22,
   "daily_pick_count": 5,
   "top_per_market_category": 100,
   "group_counts": {
+    "Sverige|Energi|business_leader": 8,
     "Sverige|Hälsa|business_leader": 100,
     "Sverige|Hälsa|corporate_insider": 100,
     "Sverige|Industri|corporate_insider": 50,
@@ -18,7 +19,6 @@
     "Sverige|Finans|corporate_insider": 100,
     "Sverige|Teknik|corporate_insider": 62,
     "Sverige|Övrigt|business_leader": 100,
-    "Sverige|Energi|business_leader": 7,
     "Sverige|Finans|business_leader": 22,
     "Sverige|Industri|business_leader": 26,
     "Sverige|Energi|corporate_insider": 45,
@@ -36,7 +36,7 @@
     "USA|Energi|political": 58
   },
   "person_type_counts": {
-    "business_leader": 276,
+    "business_leader": 277,
     "corporate_insider": 458,
     "political": 411
   },
@@ -46,8 +46,8 @@
       "error": "HTTP Error 403: Forbidden"
     },
     "Sverige": {
-      "ok": false,
-      "error": "The read operation timed out"
+      "ok": true,
+      "new_records": 40
     },
     "US politicians": {
       "ok": true,
