@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-29T21:58:34.907022Z",
+  "generated_at": "2026-12-30T02:56:15.489345Z",
   "source": "SEC EDGAR Form 4 + Finansinspektionen + congressional disclosure mirrors + Federal Register + Stooq/Yahoo EOD",
   "is_demo": false,
   "record_count": 1145,
@@ -47,7 +47,7 @@
     },
     "Sverige": {
       "ok": true,
-      "new_records": 35
+      "new_records": 36
     },
     "US politicians": {
       "ok": true,
