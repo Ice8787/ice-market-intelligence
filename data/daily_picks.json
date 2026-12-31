@@ -8,7 +8,7 @@
     "current_price": 137.3800048828125,
     "momentum20": 35.11,
     "momentum60": 21.77,
-    "volume_ratio": 0.72,
+    "volume_ratio": 0.73,
     "rsi14": 77.3,
     "trend_score": 60,
     "reasons": [
@@ -176,7 +176,7 @@
     "current_price": 202.44000244140625,
     "momentum20": 9.5,
     "momentum60": -26.76,
-    "volume_ratio": 0.73,
+    "volume_ratio": 0.74,
     "rsi14": 60.9,
     "trend_score": 55,
     "reasons": [
@@ -211,7 +211,7 @@
     "current_price": 12.430000305175781,
     "momentum20": 0.89,
     "momentum60": 2.3,
-    "volume_ratio": 0.5,
+    "volume_ratio": 0.52,
     "rsi14": 69.2,
     "trend_score": 35,
     "reasons": [
